@@ -2685,7 +2685,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2683,
+      "Y": 1033,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -2747,7 +2756,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2445,
+      "Y": 1516,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -2809,7 +2827,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2594,
+      "Y": 980,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -2871,7 +2898,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2463,
+      "Y": 1335,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -2933,7 +2969,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2474,
+      "Y": 1075,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -2995,7 +3040,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2023,
+      "Y": 1454,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3057,7 +3111,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1895,
+      "Y": 1189,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3119,7 +3182,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2669,
+      "Y": 1374,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3181,7 +3253,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2424,
+      "Y": 1366,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3243,7 +3324,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2105,
+      "Y": 1423,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3305,7 +3395,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2382,
+      "Y": 1154,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3367,7 +3466,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2488,
+      "Y": 1157,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3429,7 +3537,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2644,
+      "Y": 1352,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3491,7 +3608,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2105,
+      "Y": 1200,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3553,7 +3679,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2108,
+      "Y": 1083,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3615,7 +3750,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2460,
+      "Y": 1061,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3677,7 +3821,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2531,
+      "Y": 1260,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3739,7 +3892,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2186,
+      "Y": 1242,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3801,7 +3963,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2694,
+      "Y": 1182,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3863,7 +4034,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1934,
+      "Y": 1636,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3925,7 +4105,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2293,
+      "Y": 1299,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -3987,7 +4176,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1874,
+      "Y": 1849,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4049,7 +4247,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2541,
+      "Y": 1129,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4111,7 +4318,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2435,
+      "Y": 1391,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4173,7 +4389,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1675,
+      "Y": 1033,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4235,7 +4460,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2286,
+      "Y": 1757,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4297,7 +4531,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1771,
+      "Y": 1164,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4359,7 +4602,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2484,
+      "Y": 1427,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4421,7 +4673,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2343,
+      "Y": 1256,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4483,7 +4744,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2506,
+      "Y": 1303,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4545,7 +4815,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2463,
+      "Y": 1388,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4607,7 +4886,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 1895,
+      "Y": 1391,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4669,7 +4957,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2371,
+      "Y": 1342,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4731,7 +5028,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2080,
+      "Y": 1281,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4793,7 +5099,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2069,
+      "Y": 1643,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4855,7 +5170,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2438,
+      "Y": 1203,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4917,7 +5241,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2151,
+      "Y": 1249,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -4979,7 +5312,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2875,
+      "Y": 1093,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -5041,7 +5383,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2261,
+      "Y": 838,
+      "Class": "SRAD",
+      "Note": "",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -5134,7 +5485,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2350,
+      "Y": 1299,
+      "Class": "SRAD",
+      "Note": "S",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
@@ -5289,7 +5649,16 @@
    "height": 3000,
    "annotations": {
     "regions": [],
-    "points": []
+    "points": [
+     {
+      "Id": 0,
+      "X": 2406,
+      "Y": 1075,
+      "Class": "SRAD",
+      "Note": "M",
+      "Data": {}
+     }
+    ]
    },
    "layers": [],
    "channels": [
