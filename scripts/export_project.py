@@ -8,7 +8,7 @@ Usage:
 
 If --all is used, a master CSV will be written to `data/master_taglab_data.csv`.
 When exporting a single project, this script now defaults to writing only the
-per-project CSV in the project folder (named `<projectname>_taglab_data.csv`).
+per-project CSV in the project folder (named `<projectname>_export.csv`).
 Use `--skip-master` and `--no-project-csv` to control outputs.
 """
 import argparse

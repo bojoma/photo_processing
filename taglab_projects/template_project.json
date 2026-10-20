@@ -612,6 +612,22 @@
       ],
       "visible": true
     },
+    "RFAV": {
+      "id": "RFAV",
+      "name": "RFAV",
+      "description": "Recruit_Faviidae",
+      "fill": [
+        255,
+        128,
+        64
+      ],
+      "border": [
+        0,
+        0,
+        0
+      ],
+      "visible": true
+    },
     "RMEA": {
       "id": "RMEA",
       "name": "RMEA",
