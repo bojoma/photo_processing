@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "North Bay Black Coral Photos"
+  navbar: false
+
+format:
+  html:
+    toc: false
+    page-layout: full
+    css: map.css
+
+resources:
+  - photo_points.geojson

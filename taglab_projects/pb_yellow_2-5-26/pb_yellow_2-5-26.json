@@ -4,6 +4,22 @@
   "dictionary_name": "Margo_Coral_thesis_Dictionary",
   "dictionary_description": "Custom dictionary for Hurricane Hole surveys",
   "labels": {
+    "PDIG": {
+      "id": "PDIG",
+      "name": "PDIG",
+      "description": "digitate Porites",
+      "fill": [
+        128,
+        0,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
     "SRAD": {
       "id": "SRAD",
       "name": "SRAD",
@@ -14,9 +30,9 @@
         128
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -30,25 +46,9 @@
         128
       ],
       "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PDIG": {
-      "id": "PDIG",
-      "name": "PDIG",
-      "description": "digitate Porites",
-      "fill": [
-        128,
-        0,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -62,617 +62,9 @@
         192
       ],
       "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "OANN": {
-      "id": "OANN",
-      "name": "OANN",
-      "description": "Orbicella annularis",
-      "fill": [
-        64,
-        64,
-        64
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "ORBI": {
-      "id": "ORBI",
-      "name": "ORBI",
-      "description": "Orbicella spp.",
-      "fill": [
-        64,
-        64,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "AAGA": {
-      "id": "AAGA",
-      "name": "AAGA",
-      "description": "Agaricia agaricites",
-      "fill": [
-        255,
-        255,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "ACER": {
-      "id": "ACER",
-      "name": "ACER",
-      "description": "Acropora cervicornis",
-      "fill": [
-        255,
-        0,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "AGAR": {
-      "id": "AGAR",
-      "name": "AGAR",
-      "description": "Agaricia spp.",
-      "fill": [
-        0,
-        255,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "ALAM": {
-      "id": "ALAM",
-      "name": "ALAM",
-      "description": "Agaricia lamarcki",
-      "fill": [
-        128,
-        255,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "APAL": {
-      "id": "APAL",
-      "name": "APAL",
-      "description": "Acropora palmata",
-      "fill": [
-        255,
-        128,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "ATEN": {
-      "id": "ATEN",
-      "name": "ATEN",
-      "description": "Agaricia tenuifolia",
-      "fill": [
-        0,
-        255,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "CLAR": {
-      "id": "CLAR",
-      "name": "CLAR",
-      "description": "Cladocora arbuscula",
-      "fill": [
-        0,
-        255,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "CNAT": {
-      "id": "CNAT",
-      "name": "CNAT",
-      "description": "Colpophyllia natans",
-      "fill": [
-        0,
-        128,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "DCYL": {
-      "id": "DCYL",
-      "name": "DCYL",
-      "description": "Dendrogyra cylindrus",
-      "fill": [
-        0,
-        0,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "DLAB": {
-      "id": "DLAB",
-      "name": "DLAB",
-      "description": "Diploria labyrinthiformis",
-      "fill": [
-        255,
-        0,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "DSTO": {
-      "id": "DSTO",
-      "name": "DSTO",
-      "description": "Dichocoenia stokesii",
-      "fill": [
-        128,
-        0,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "EFAS": {
-      "id": "EFAS",
-      "name": "EFAS",
-      "description": "Eusmilia fastigiata",
-      "fill": [
-        255,
-        0,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "FFRA": {
-      "id": "FFRA",
-      "name": "FFRA",
-      "description": "Favia fragum",
-      "fill": [
-        255,
-        128,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MARE": {
-      "id": "MARE",
-      "name": "MARE",
-      "description": "Manicina areolata",
-      "fill": [
-        128,
-        255,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MCAV": {
-      "id": "MCAV",
-      "name": "MCAV",
-      "description": "Montastraea cavernosa",
-      "fill": [
-        0,
-        128,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MCOM": {
-      "id": "MCOM",
-      "name": "MCOM",
-      "description": "Millepora complanata",
-      "fill": [
-        255,
-        128,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MEAN": {
-      "id": "MEAN",
-      "name": "MEAN",
-      "description": "Meandrina spp.",
-      "fill": [
-        255,
-        255,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MILL": {
-      "id": "MILL",
-      "name": "MILL",
-      "description": "Millepora spp.",
-      "fill": [
-        128,
-        255,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MLAM": {
-      "id": "MLAM",
-      "name": "MLAM",
-      "description": "Mycetophyllia lamarckiana",
-      "fill": [
-        128,
-        0,
-        128
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MMEA": {
-      "id": "MMEA",
-      "name": "MMEA",
-      "description": "Meandrina meandrites",
-      "fill": [
-        128,
-        128,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "MYCE": {
-      "id": "MYCE",
-      "name": "MYCE",
-      "description": "Mycetophyllia spp.",
-      "fill": [
-        128,
-        128,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "ODIF": {
-      "id": "ODIF",
-      "name": "ODIF",
-      "description": "Oculina diffusa",
-      "fill": [
-        192,
-        192,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "OFAV": {
-      "id": "OFAV",
-      "name": "OFAV",
-      "description": "Orbicella faveolata",
-      "fill": [
-        192,
-        64,
-        64
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "OFRA": {
-      "id": "OFRA",
-      "name": "OFRA",
-      "description": "Orbicella franksi",
-      "fill": [
-        64,
-        192,
-        64
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PCLI": {
-      "id": "PCLI",
-      "name": "PCLI",
-      "description": "Pseudodiploria clivosa",
-      "fill": [
-        192,
-        192,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PDIV": {
-      "id": "PDIV",
-      "name": "PDIV",
-      "description": "Porites divaricata",
-      "fill": [
-        64,
-        192,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PFUR": {
-      "id": "PFUR",
-      "name": "PFUR",
-      "description": "Porites furcata",
-      "fill": [
-        255,
-        192,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PHAM": {
-      "id": "PHAM",
-      "name": "PHAM",
-      "description": "Phyllangia americana",
-      "fill": [
-        192,
-        192,
-        64
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PPOR": {
-      "id": "PPOR",
-      "name": "PPOR",
-      "description": "Porites porites",
-      "fill": [
-        192,
-        255,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "PSTR": {
-      "id": "PSTR",
-      "name": "PSTR",
-      "description": "Pseudodiploria strigosa",
-      "fill": [
-        255,
-        255,
-        192
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RACR": {
-      "id": "RACR",
-      "name": "RACR",
-      "description": "Recruit_Acroporidae",
-      "fill": [
-        255,
-        0,
-        165
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RAGA": {
-      "id": "RAGA",
-      "name": "RAGA",
-      "description": "Recruit_Agariciidae",
-      "fill": [
-        0,
-        255,
-        165
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RMEA": {
-      "id": "RMEA",
-      "name": "RMEA",
-      "description": "Recruit_Meandrinidae",
-      "fill": [
-        165,
-        165,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RMER": {
-      "id": "RMER",
-      "name": "RMER",
-      "description": "Recruit_Merulinidae",
-      "fill": [
-        165,
-        0,
-        255
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RMIL": {
-      "id": "RMIL",
-      "name": "RMIL",
-      "description": "Recruit_Milleporidae",
-      "fill": [
-        165,
-        255,
-        165
-      ],
-      "border": [
-        0,
-        0,
-        0
-      ],
-      "visible": true
-    },
-    "RMUS": {
-      "id": "RMUS",
-      "name": "RMUS",
-      "description": "Recruit_Mussidae",
-      "fill": [
-        165,
-        255,
-        0
-      ],
-      "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -686,9 +78,649 @@
         0
       ],
       "border": [
-        0,
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RMUS": {
+      "id": "RMUS",
+      "name": "RMUS",
+      "description": "Recruit_Mussidae",
+      "fill": [
+        165,
+        255,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MARE": {
+      "id": "MARE",
+      "name": "MARE",
+      "description": "Manicina areolata",
+      "fill": [
+        128,
+        255,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "ORBI": {
+      "id": "ORBI",
+      "name": "ORBI",
+      "description": "Orbicella spp.",
+      "fill": [
+        64,
+        64,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "AAGA": {
+      "id": "AAGA",
+      "name": "AAGA",
+      "description": "Agaricia agaricites",
+      "fill": [
+        255,
+        255,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "ACER": {
+      "id": "ACER",
+      "name": "ACER",
+      "description": "Acropora cervicornis",
+      "fill": [
+        255,
         0,
         0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "AGAR": {
+      "id": "AGAR",
+      "name": "AGAR",
+      "description": "Agaricia spp.",
+      "fill": [
+        0,
+        255,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "ALAM": {
+      "id": "ALAM",
+      "name": "ALAM",
+      "description": "Agaricia lamarcki",
+      "fill": [
+        128,
+        255,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "APAL": {
+      "id": "APAL",
+      "name": "APAL",
+      "description": "Acropora palmata",
+      "fill": [
+        255,
+        128,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "ATEN": {
+      "id": "ATEN",
+      "name": "ATEN",
+      "description": "Agaricia tenuifolia",
+      "fill": [
+        0,
+        255,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "CLAR": {
+      "id": "CLAR",
+      "name": "CLAR",
+      "description": "Cladocora arbuscula",
+      "fill": [
+        0,
+        255,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "CNAT": {
+      "id": "CNAT",
+      "name": "CNAT",
+      "description": "Colpophyllia natans",
+      "fill": [
+        0,
+        128,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "DCYL": {
+      "id": "DCYL",
+      "name": "DCYL",
+      "description": "Dendrogyra cylindrus",
+      "fill": [
+        0,
+        0,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "DLAB": {
+      "id": "DLAB",
+      "name": "DLAB",
+      "description": "Diploria labyrinthiformis",
+      "fill": [
+        255,
+        0,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "DSTO": {
+      "id": "DSTO",
+      "name": "DSTO",
+      "description": "Dichocoenia stokesii",
+      "fill": [
+        128,
+        0,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "EFAS": {
+      "id": "EFAS",
+      "name": "EFAS",
+      "description": "Eusmilia fastigiata",
+      "fill": [
+        255,
+        0,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "FFRA": {
+      "id": "FFRA",
+      "name": "FFRA",
+      "description": "Favia fragum",
+      "fill": [
+        255,
+        128,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MCAV": {
+      "id": "MCAV",
+      "name": "MCAV",
+      "description": "Montastraea cavernosa",
+      "fill": [
+        0,
+        128,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MCOM": {
+      "id": "MCOM",
+      "name": "MCOM",
+      "description": "Millepora complanata",
+      "fill": [
+        255,
+        128,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MEAN": {
+      "id": "MEAN",
+      "name": "MEAN",
+      "description": "Meandrina spp.",
+      "fill": [
+        255,
+        255,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MILL": {
+      "id": "MILL",
+      "name": "MILL",
+      "description": "Millepora spp.",
+      "fill": [
+        128,
+        255,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MLAM": {
+      "id": "MLAM",
+      "name": "MLAM",
+      "description": "Mycetophyllia lamarckiana",
+      "fill": [
+        128,
+        0,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MMEA": {
+      "id": "MMEA",
+      "name": "MMEA",
+      "description": "Meandrina meandrites",
+      "fill": [
+        128,
+        128,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "MYCE": {
+      "id": "MYCE",
+      "name": "MYCE",
+      "description": "Mycetophyllia spp.",
+      "fill": [
+        128,
+        128,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "OANN": {
+      "id": "OANN",
+      "name": "OANN",
+      "description": "Orbicella annularis",
+      "fill": [
+        64,
+        64,
+        64
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "ODIF": {
+      "id": "ODIF",
+      "name": "ODIF",
+      "description": "Oculina diffusa",
+      "fill": [
+        192,
+        192,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "OFAV": {
+      "id": "OFAV",
+      "name": "OFAV",
+      "description": "Orbicella faveolata",
+      "fill": [
+        192,
+        64,
+        64
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "OFRA": {
+      "id": "OFRA",
+      "name": "OFRA",
+      "description": "Orbicella franksi",
+      "fill": [
+        64,
+        192,
+        64
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PCLI": {
+      "id": "PCLI",
+      "name": "PCLI",
+      "description": "Pseudodiploria clivosa",
+      "fill": [
+        192,
+        192,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PDIV": {
+      "id": "PDIV",
+      "name": "PDIV",
+      "description": "Porites divaricata",
+      "fill": [
+        64,
+        192,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PFUR": {
+      "id": "PFUR",
+      "name": "PFUR",
+      "description": "Porites furcata",
+      "fill": [
+        255,
+        192,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PHAM": {
+      "id": "PHAM",
+      "name": "PHAM",
+      "description": "Phyllangia americana",
+      "fill": [
+        192,
+        192,
+        64
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PORI": {
+      "id": "PORI",
+      "name": "PORI",
+      "description": "Porites spp.",
+      "fill": [
+        0,
+        128,
+        0
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PPOR": {
+      "id": "PPOR",
+      "name": "PPOR",
+      "description": "Porites porites",
+      "fill": [
+        192,
+        255,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "PSTR": {
+      "id": "PSTR",
+      "name": "PSTR",
+      "description": "Pseudodiploria strigosa",
+      "fill": [
+        255,
+        255,
+        192
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RACR": {
+      "id": "RACR",
+      "name": "RACR",
+      "description": "Recruit_Acroporidae",
+      "fill": [
+        255,
+        0,
+        165
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RAGA": {
+      "id": "RAGA",
+      "name": "RAGA",
+      "description": "Recruit_Agariciidae",
+      "fill": [
+        0,
+        255,
+        165
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RFAV": {
+      "id": "RFAV",
+      "name": "RFAV",
+      "description": "Recruit_Faviidae",
+      "fill": [
+        255,
+        128,
+        64
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RMEA": {
+      "id": "RMEA",
+      "name": "RMEA",
+      "description": "Recruit_Meandrinidae",
+      "fill": [
+        165,
+        165,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RMER": {
+      "id": "RMER",
+      "name": "RMER",
+      "description": "Recruit_Merulinidae",
+      "fill": [
+        165,
+        0,
+        255
+      ],
+      "border": [
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "RMIL": {
+      "id": "RMIL",
+      "name": "RMIL",
+      "description": "Recruit_Milleporidae",
+      "fill": [
+        165,
+        255,
+        165
+      ],
+      "border": [
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -702,9 +734,9 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -718,9 +750,9 @@
         128
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -734,9 +766,9 @@
         128
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -750,9 +782,9 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -766,9 +798,9 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -782,9 +814,25 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "SIST": {
+      "id": "SIST",
+      "name": "SIST",
+      "description": "Siderastrea stellata",
+      "fill": [
+        128,
+        128,
+        128
+      ],
+      "border": [
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -798,9 +846,9 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -814,9 +862,25 @@
         255
       ],
       "border": [
-        0,
-        0,
+        200,
+        200,
+        200
+      ],
+      "visible": true
+    },
+    "TCOC": {
+      "id": "TCOC",
+      "name": "TCOC",
+      "description": "Tubastraea coccinea",
+      "fill": [
+        255,
+        64,
         0
+      ],
+      "border": [
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -830,9 +894,9 @@
         128
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     },
@@ -846,9 +910,9 @@
         255
       ],
       "border": [
-        0,
-        0,
-        0
+        200,
+        200,
+        200
       ],
       "visible": true
     }

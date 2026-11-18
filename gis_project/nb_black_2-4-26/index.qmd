@@ -1,0 +1,159 @@
+---
+title: "North Bay Black · February 4, 2026"
+subtitle: "Photo locations and coral annotations"
+---
+
+This test map contains one point per photo. Multiple annotations for the same
+photo are grouped together in the popup.
+
+<div class="map-toolbar">
+  <label for="substrate-filter">Substrate / note</label>
+  <select id="substrate-filter">
+    <option value="">All photos</option>
+  </select>
+  <span id="photo-count" role="status">Loading photo locations…</span>
+</div>
+
+<div id="map" role="application" aria-label="Map of coral survey photos"></div>
+<p id="map-error" class="map-error" role="alert" hidden>
+  The map data could not be loaded. Render this Quarto project and serve its
+  output over HTTP.
+</p>
+
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+  crossorigin=""
+>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+>
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+>
+<script
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+  crossorigin=""
+></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+<script>
+  const map = L.map("map", { preferCanvas: true });
+
+  L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    {
+      attribution:
+        "Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+      maxNativeZoom: 19,
+      maxZoom: 22
+    }
+  ).addTo(map);
+
+  const photoMarkers = L.markerClusterGroup({
+    showCoverageOnHover: false,
+    maxClusterRadius: 42,
+    spiderfyOnMaxZoom: true
+  }).addTo(map);
+
+  const filter = document.getElementById("substrate-filter");
+  const count = document.getElementById("photo-count");
+  const error = document.getElementById("map-error");
+  let photoFeatures = [];
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[character]);
+  }
+
+  function popupHtml(properties) {
+    const substrates = properties.substrates || "Unrecorded";
+    const source = escapeHtml(properties.photo_url);
+    return `
+      <article class="photo-popup">
+        <img src="${source}" alt="${escapeHtml(properties.photo_filename)}" loading="lazy">
+        <h2>${escapeHtml(properties.photo_filename)}</h2>
+        <p><strong>Classes:</strong> ${escapeHtml(properties.classes || "None")}</p>
+        <p><strong>Substrate / note:</strong> ${escapeHtml(substrates)}</p>
+        <p><strong>Annotations:</strong> ${escapeHtml(properties.annotation_count)}</p>
+        <details>
+          <summary>Annotation measurements</summary>
+          <pre>${escapeHtml(properties.annotation_details)}</pre>
+        </details>
+      </article>`;
+  }
+
+  function matchesSubstrate(properties, selected) {
+    if (!selected) return true;
+    if (selected === "unrecorded") return properties.has_unrecorded_substrate;
+    return properties.substrates
+      .split(", ")
+      .filter(Boolean)
+      .includes(selected);
+  }
+
+  function showPhotos() {
+    const selected = filter.value;
+    const visible = photoFeatures.filter((feature) =>
+      matchesSubstrate(feature.properties, selected)
+    );
+    photoMarkers.clearLayers();
+    for (const feature of visible) {
+      const marker = L.marker(
+        [feature.geometry.coordinates[1], feature.geometry.coordinates[0]],
+        { title: feature.properties.photo_filename }
+      );
+      marker.bindPopup(popupHtml(feature.properties), { maxWidth: 420 });
+      photoMarkers.addLayer(marker);
+    }
+    count.textContent = `${visible.length} of ${photoFeatures.length} photos`;
+  }
+
+  fetch("photo_points.geojson")
+    .then((response) => {
+      if (!response.ok) throw new Error(`Could not load photo points (${response.status})`);
+      return response.json();
+    })
+    .then((data) => {
+      photoFeatures = data.features;
+      const values = new Set();
+      let hasUnrecorded = false;
+      for (const feature of photoFeatures) {
+        for (const value of feature.properties.substrates.split(", ").filter(Boolean)) {
+          values.add(value);
+        }
+        hasUnrecorded ||= feature.properties.has_unrecorded_substrate;
+      }
+      for (const value of [...values].sort((a, b) => a.localeCompare(b))) {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = value;
+        filter.append(option);
+      }
+      if (hasUnrecorded) {
+        const option = document.createElement("option");
+        option.value = "unrecorded";
+        option.textContent = "Unrecorded";
+        filter.append(option);
+      }
+      const bounds = L.geoJSON(data).getBounds();
+      map.fitBounds(bounds.pad(0.15), { maxZoom: 19 });
+      showPhotos();
+    })
+    .catch((cause) => {
+      console.error(cause);
+      count.textContent = "Photo locations unavailable";
+      error.hidden = false;
+    });
+
+  filter.addEventListener("change", showPhotos);
+</script>

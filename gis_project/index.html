@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f1e8">
+    <title>Hurricane Hole Coral Photos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <p class="eyebrow">Hurricane Hole · Photo archive</p>
+        <h1>Coral photo gallery</h1>
+        <p class="intro">Browse survey photos with annotations for selected coral taxa.</p>
+      </header>
+
+      <section class="toolbar" aria-label="Gallery filters">
+        <label for="substrate-filter">Substrate / note</label>
+        <select id="substrate-filter" disabled>
+          <option value="">All substrate values</option>
+        </select>
+        <p class="filter-help">Values come from the original TagLab substrate/note field. Blank annotations are listed as unrecorded.</p>
+      </section>
+
+      <section aria-label="Photos">
+        <div class="gallery-summary">
+          <p id="result-count" role="status">Loading photos…</p>
+        </div>
+        <div id="gallery" class="gallery" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden>No photos match this substrate value.</p>
+        <p id="load-error" class="load-error" role="alert" hidden>Photos could not be loaded. Try serving this folder over HTTP instead of opening the file directly.</p>
+      </section>
+    </main>
+
+    <dialog id="photo-dialog" aria-label="Photo details">
+      <button class="dialog-close" type="button" aria-label="Close photo">Close</button>
+      <img id="dialog-image" alt="">
+      <div class="dialog-caption">
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-project"></p>
+        <p id="dialog-classes"></p>
+        <p id="dialog-substrates"></p>
+      </div>
+    </dialog>
+  </body>
+</html>

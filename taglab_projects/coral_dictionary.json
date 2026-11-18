@@ -3,6 +3,20 @@
   "Description": "Custom dictionary for Hurricane Hole surveys",
   "Labels": [
     {
+      "name": "PDIG",
+      "fill": [
+        128,
+        0,
+        0
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "digitate Porites"
+    },
+    {
       "name": "SRAD",
       "fill": [
         255,
@@ -31,34 +45,6 @@
       "description": "Siderastrea siderea"
     },
     {
-      "name": "SIST",
-      "fill": [
-        128,
-        128,
-        128
-      ],
-      "stroke": [
-        0,
-        0,
-        0
-      ],
-      "description": "Siderastrea stellata"
-    },
-    {
-      "name": "PDIG",
-      "fill": [
-        128,
-        0,
-        0
-      ],
-      "stroke": [
-        0,
-        0,
-        0
-      ],
-      "description": "digitate Porites"
-    },
-    {
       "name": "PAST",
       "fill": [
         192,
@@ -73,18 +59,46 @@
       "description": "Porites astreoides"
     },
     {
-      "name": "OANN",
+      "name": "RPOR",
       "fill": [
-        64,
-        64,
-        64
+        255,
+        165,
+        0
       ],
       "stroke": [
         0,
         0,
         0
       ],
-      "description": "Orbicella annularis"
+      "description": "Recruit_Poritidae"
+    },
+    {
+      "name": "RMUS",
+      "fill": [
+        165,
+        255,
+        0
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Recruit_Mussidae"
+    },
+    {
+      "name": "MARE",
+      "fill": [
+        128,
+        255,
+        128
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Manicina areolata"
     },
     {
       "name": "ORBI",
@@ -283,20 +297,6 @@
       "description": "Favia fragum"
     },
     {
-      "name": "MARE",
-      "fill": [
-        128,
-        255,
-        128
-      ],
-      "stroke": [
-        0,
-        0,
-        0
-      ],
-      "description": "Manicina areolata"
-    },
-    {
       "name": "MCAV",
       "fill": [
         0,
@@ -395,6 +395,20 @@
       "description": "Mycetophyllia spp."
     },
     {
+      "name": "OANN",
+      "fill": [
+        64,
+        64,
+        64
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Orbicella annularis"
+    },
+    {
       "name": "ODIF",
       "fill": [
         192,
@@ -491,6 +505,20 @@
         0
       ],
       "description": "Phyllangia americana"
+    },
+    {
+      "name": "PORI",
+      "fill": [
+        0,
+        128,
+        0
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Porites spp."
     },
     {
       "name": "PPOR",
@@ -605,34 +633,6 @@
       "description": "Recruit_Milleporidae"
     },
     {
-      "name": "RMUS",
-      "fill": [
-        165,
-        255,
-        0
-      ],
-      "stroke": [
-        0,
-        0,
-        0
-      ],
-      "description": "Recruit_Mussidae"
-    },
-    {
-      "name": "RPOR",
-      "fill": [
-        255,
-        165,
-        0
-      ],
-      "stroke": [
-        0,
-        0,
-        0
-      ],
-      "description": "Recruit_Poritidae"
-    },
-    {
       "name": "RSID",
       "fill": [
         0,
@@ -717,6 +717,20 @@
       "description": "Stephanocoenia intersepta"
     },
     {
+      "name": "SIST",
+      "fill": [
+        128,
+        128,
+        128
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Siderastrea stellata"
+    },
+    {
       "name": "SLAC",
       "fill": [
         192,
@@ -743,6 +757,20 @@
         0
       ],
       "description": "Solenastrea spp."
+    },
+    {
+      "name": "TCOC",
+      "fill": [
+        255,
+        64,
+        0
+      ],
+      "stroke": [
+        0,
+        0,
+        0
+      ],
+      "description": "Tubastraea coccinea"
     },
     {
       "name": "TUBA",
