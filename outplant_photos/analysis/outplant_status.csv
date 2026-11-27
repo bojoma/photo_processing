@@ -1,0 +1,11 @@
+outplant_id,status_at_relocation,last_confirmed_alive_date,relocation_date,first_dead_observed_date
+0366,survived,2026-04-24,2026-05-12,NA
+2169,survived,2026-04-24,2026-05-12,NA
+2271,survived,2026-04-24,2026-05-12,NA
+2870,survived,2026-04-24,2026-05-12,NA
+0693,appeared_dead,2026-04-24,2026-05-12,2026-05-12
+0329,appeared_dead,2026-04-24,2026-05-12,2026-05-12
+1026,appeared_dead,2026-04-24,2026-05-12,2026-05-12
+2216,appeared_dead,2026-04-24,2026-05-12,2026-05-12
+2817,appeared_dead,2026-04-24,2026-05-12,2026-05-12
+2858,appeared_dead,2026-04-24,2026-05-12,2026-05-12

@@ -799,6 +799,12 @@
         0
       ],
       "description": "Unidentified"
+    },
+    {
+      "name": "MADR",
+      "fill": [64, 128, 255],
+      "stroke": [0, 0, 0],
+      "description": "Madracis spp."
     }
   ]
 }

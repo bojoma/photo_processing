@@ -867,6 +867,14 @@
         0
       ],
       "visible": true
+    },
+    "MADR": {
+      "id": "MADR",
+      "name": "MADR",
+      "description": "Madracis spp.",
+      "fill": [64, 128, 255],
+      "border": [0, 0, 0],
+      "visible": true
     }
   },
   "images": [
