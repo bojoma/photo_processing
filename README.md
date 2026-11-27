@@ -41,6 +41,53 @@ python3 scripts/export_project.py --project taglab_projects/nb_black_2-5-26
 python3 scripts/export_project.py --all
 ```
 
+- Export outplant geometry and photo-level presence/absence flags:
+
+```bash
+python3 scripts/export_outplant_photos.py
+```
+
+This writes a `<project>_taglab_project_export.csv` next to each outplant
+project JSON and combines them into
+`outplant_photos/master_outplant_photos_export.csv`, including the image
+`acquisition_date`. The `CCA`, `turf`, `red algae`, and `bivalve` columns are `P` if
+the photo has a matching annotation and `A` otherwise. Mixed CCA+turf classes
+count as present for both; `CCA Other` counts as CCA. The red algae flag
+includes `Red algae`, `Galaxaura`, and `Peysonnelia`, as well as an `Other`
+annotation whose note is `red algae` or `red aglae`. The outplant project
+dictionaries include `Red algae` and `Bivalve` labels for annotation. Exports
+have one row per photo; when multiple regions are annotated, area and
+perimeter are summed and length/width come from the largest region.
+
+- Analyze outplant growth from the dated geometry exports:
+
+```bash
+Rscript scripts/analyze_outplant_growth.R
+```
+
+The script writes measurement and interval growth tables, an outplant summary,
+and area trajectory plots to `outplant_photos/analysis/`. The summary includes
+initial and final `length_cm` measurements and their difference (linear
+extension in cm), plus linear extension per year (cm/year), for the
+pre-disturbance and post-relocation periods. Annualized extension is blank when
+fewer than two dated length measurements are available; endpoint fields are
+blank when no length measurements are available for a period. It separates
+pre-disturbance growth (through the last confirmed-alive date, April 24, 2026)
+from post-relocation growth (May 12, 2026 onward) for the four survivors. The
+low-tide event date is not known from the records; May 12 is the move date and
+the first date the six corals were observed to appear dead. The script does
+not impute zero growth after death. It also reads the sibling
+`steer/data/NPS CMC STEER Outplant Experiment.xlsx` workbook when available;
+for IDs without TagLab exports, its CoralData living-tissue areas are used.
+The current workbook measurements for those six end on January 2, so the
+summary flags their pre-disturbance coverage as incomplete. Once those corals
+are measured in TagLab, their exports will take precedence over the workbook
+records. The workbook and TagLab measurements use different workflows, so
+compare survivor and dead-coral growth rates only after measuring the dead
+corals with the same method. The results are descriptive for these ten
+individuals; the low-tide event and subsequent relocation cannot be separated
+causally.
+
 Notes:
 - Per-project wrapper scripts (`export_taglab.py`) were removed in favor of the single canonical script above. If you prefer lightweight wrappers, run `scripts/generate_project_exporters.py` to recreate them.
 - To avoid creating or updating the master CSV when exporting a single project, pass `--skip-master`.
@@ -49,12 +96,20 @@ Notes:
 3. Clean Garmin photo waypoints and join them to TagLab exports:
 
    - Open `photo_processing.Rproj` in RStudio and run `scripts/cleaning_garmin.R`.
-   - The script automatically uses the only CSV in `data/garmin_csvs/`. If that
-     folder contains multiple CSVs, it prompts you to choose one. You can also
-     pass a CSV path to `Rscript scripts/cleaning_garmin.R path/to/file.csv`.
-     The script writes a separate
-     `<source>_photo_coordinates.csv` file under `data/cleaned_coordinates/`;
-     it does not overwrite the source.
+   - Running `scripts/cleaning_garmin.R` processes every CSV in
+     `data/garmin_csvs/` and writes a separate
+     `<source>_photo_coordinates.csv` file for each one under
+     `data/cleaned_coordinates/`. To process only specific files, pass one or
+     more paths to the script, for example:
+
+     ```bash
+     Rscript scripts/cleaning_garmin.R data/garmin_csvs/nb_black_2-4-26.csv
+     ```
+
+     The script does not overwrite the source CSVs.
+     Filenames are reduced to eight characters to remove digits Garmin may
+     append. If multiple waypoints reduce to the same filename, the script
+     warns and keeps the first occurrence in the source CSV.
    - Run `python3 scripts/export_project.py --all`. Matching `lat` and
      `lon` columns are added to per-project and master TagLab exports by
      photo filename. Photos without matching Garmin coordinates have blank
