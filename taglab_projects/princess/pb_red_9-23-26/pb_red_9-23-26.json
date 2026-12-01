@@ -1,5 +1,5 @@
 {
-  "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/princess/pb_blue_9-23-25/pb_blue_9-23-25.json",
+  "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/princess/pb_red_9-23-26/pb_red_9-23-26.json",
   "working_area": null,
   "dictionary_name": "coral_dictionary",
   "dictionary_description": "Custom dictionary for Hurricane Hole surveys",
@@ -943,12 +943,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230141.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230509.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230141",
+      "name": "P9230509",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -974,12 +974,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230142.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230510.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230142",
+      "name": "P9230510",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1005,12 +1005,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230143.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230511.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230143",
+      "name": "P9230511",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1036,12 +1036,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230144.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230512.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230144",
+      "name": "P9230512",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1067,12 +1067,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230145.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230513.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230145",
+      "name": "P9230513",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1098,12 +1098,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230146.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230514.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230146",
+      "name": "P9230514",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1129,12 +1129,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230147.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230515.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230147",
+      "name": "P9230515",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1160,12 +1160,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230148.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230516.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230148",
+      "name": "P9230516",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1191,12 +1191,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230149.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230517.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230149",
+      "name": "P9230517",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1222,12 +1222,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230150.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230518.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230150",
+      "name": "P9230518",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1253,12 +1253,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230151.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230519.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230151",
+      "name": "P9230519",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1284,12 +1284,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230152.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230520.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230152",
+      "name": "P9230520",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1315,12 +1315,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230153.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230521.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230153",
+      "name": "P9230521",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1346,12 +1346,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230154.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230522.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230154",
+      "name": "P9230522",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1377,12 +1377,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230155.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230523.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230155",
+      "name": "P9230523",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1408,12 +1408,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230156.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230524.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230156",
+      "name": "P9230524",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1439,12 +1439,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230157.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230525.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230157",
+      "name": "P9230525",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1470,12 +1470,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230158.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230526.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230158",
+      "name": "P9230526",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1501,12 +1501,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230159.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230527.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230159",
+      "name": "P9230527",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1532,12 +1532,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230160.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230528.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230160",
+      "name": "P9230528",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1563,12 +1563,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230161.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230529.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230161",
+      "name": "P9230529",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1594,12 +1594,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230162.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230530.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230162",
+      "name": "P9230530",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1625,12 +1625,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230163.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230531.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230163",
+      "name": "P9230531",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1656,12 +1656,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230164.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230532.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230164",
+      "name": "P9230532",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1687,12 +1687,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230165.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230534.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230165",
+      "name": "P9230534",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1718,12 +1718,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230166.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230535.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230166",
+      "name": "P9230535",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1749,12 +1749,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230167.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230536.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230167",
+      "name": "P9230536",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1780,12 +1780,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230168.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230537.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230168",
+      "name": "P9230537",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1811,12 +1811,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230169.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230538.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230169",
+      "name": "P9230538",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1842,12 +1842,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230170.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230540.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230170",
+      "name": "P9230540",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1873,12 +1873,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230171.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230541.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230171",
+      "name": "P9230541",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1904,12 +1904,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230172.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230542.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230172",
+      "name": "P9230542",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1935,12 +1935,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230173.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230543.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230173",
+      "name": "P9230543",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1966,12 +1966,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230174.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230544.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230174",
+      "name": "P9230544",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -1997,12 +1997,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230175.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230545.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230175",
+      "name": "P9230545",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2028,12 +2028,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230176.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230546.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230176",
+      "name": "P9230546",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2059,12 +2059,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230177.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230547.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230177",
+      "name": "P9230547",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2090,12 +2090,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230178.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230548.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230178",
+      "name": "P9230548",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2121,12 +2121,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230179.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230549.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230179",
+      "name": "P9230549",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2152,12 +2152,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230180.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230550.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230180",
+      "name": "P9230550",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2183,12 +2183,12 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230181.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230551.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230181",
+      "name": "P9230551",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
@@ -2214,12 +2214,1159 @@
       "layers": [],
       "channels": [
         {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/blue_pb_9-23-26/P9230182.JPG",
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230552.JPG",
           "type": "RGB"
         }
       ],
       "id": "P4AD0883",
-      "name": "P9230182",
+      "name": "P9230552",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230553.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230553",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230554.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230554",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230555.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230555",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230556.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230556",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230557.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230557",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230558.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230558",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230559.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230559",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230560.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230560",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230561.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230561",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230562.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230562",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230563.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230563",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230564.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230564",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230565.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230565",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230566.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230566",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230567.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230567",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230568.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230568",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230569.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230569",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230570.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230570",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230571.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230571",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230572.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230572",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230573.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230573",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230574.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230574",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230575.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230575",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230576.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230576",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230577.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230577",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230578.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230578",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230579.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230579",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230580.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230580",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230581.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230581",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230582.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230582",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230583.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230583",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230584.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230584",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230585.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230585",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230586.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230586",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230587.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230587",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230588.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230588",
+      "workspace": [],
+      "export_dataset_area": [],
+      "acquisition_date": "2026-11-07",
+      "georef_filename": "",
+      "metadata": {},
+      "sampling_areas": [],
+      "grid": null
+    },
+    {
+      "rect": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_px_to_mm_factor": "1",
+      "width": 4000,
+      "height": 3000,
+      "annotations": {
+        "regions": [],
+        "points": []
+      },
+      "layers": [],
+      "channels": [
+        {
+          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/princess/red_pb_9-23-26/P9230589.JPG",
+          "type": "RGB"
+        }
+      ],
+      "id": "P4AD0883",
+      "name": "P9230589",
       "workspace": [],
       "export_dataset_area": [],
       "acquisition_date": "2026-11-07",
