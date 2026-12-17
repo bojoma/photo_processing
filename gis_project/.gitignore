@@ -1,0 +1,8 @@
+/coral_photo_bundle/
+/_site/
+
+/.quarto/
+**/*.quarto_ipynb
+/index_files/
+__pycache__/
+.DS_Store
