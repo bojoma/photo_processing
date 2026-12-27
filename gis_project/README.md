@@ -34,8 +34,10 @@ photos are loaded from the public Google Cloud Storage bucket.
 
 ## Prepare the coral photo and map bundle
 
-The bundle builder reads active TagLab project JSON files, the cleaned GPS
-coordinate tables, and the original camera-offload photos. It includes photos
+The bundle builder reads `data/master_taglab_data.csv` for annotation classes,
+substrates, notes, and measurements. It reads active TagLab project JSON files
+only to locate the original camera-offload photos, and reads the cleaned GPS
+coordinate tables for locations. It includes photos
 with at least one of these annotation classes:
 
 - `DLAB`, `CNAT`, `OANN`, `OFAV`, `OFRA`, `PSTR`, `PCLI`, `MCAV`, `MMEA`,
@@ -44,16 +46,10 @@ with at least one of these annotation classes:
   (`SCUB`, `SLAC`), and Acropora (`ACER`, `APAL`), plus `RACR`
   (Recruit_Acroporidae).
 
-The substrate filter uses the currently recorded codes: `R` (on root), `U`
-(under mangrove prop roots), `M` (under living canopy), `D` (under dead
-mangroves), `MD` (within 1 m of dead mangrove canopy), `S` (along rocky
-shoreline), `B` (more than 1 m from shoreline), and `DS` (dead mangroves at
-shoreline). Blank values are excluded from the filter until they are reviewed.
-Unrecognized free-text values from TagLab's note field are retained in the
-`notes` column of `photo_annotations.csv`, not treated as substrate codes.
-Review and complete these classifications before treating the filter as
-final. The builder regenerates this CSV from TagLab projects, so edits made
-only to the generated CSV will be overwritten by a rebuild.
+The substrate filter uses the nonblank values in the master CSV's `substrate`
+column, including newly added substrate values. Blank values are excluded.
+Free-text annotation notes are retained in the `notes` column of
+`photo_annotations.csv`. The master CSV is not modified by the bundle builder.
 
 The bundle builder reads active TagLab project JSON files, cleaned GPS
 coordinate tables, and original camera-offload photos. Those source datasets
@@ -62,6 +58,7 @@ pass the paths to the source data on your computer, for example:
 
 ```bash
 python3 scripts/build_coral_photo_bundle.py \
+  --master-csv ../data/master_taglab_data.csv \
   --taglab-root /path/to/taglab_projects \
   --coordinates-root /path/to/cleaned_coordinates \
   --photo-root /path/to/camera_offloads \
@@ -83,7 +80,7 @@ distinct. The output contains:
 - `build_report.json` — class counts, copied size, and a list of photos whose
   GPS is missing.
 
-The current TagLab data yields about 2 GB of matching images. The builder keeps
+The current master CSV yields about 3.2 GB of matching images. The builder keeps
 photos without a GPS match and lists them in `build_report.json`; they are
 included in `photos.json` but not mapped in the GeoJSON. Coordinate matching
 uses the project name first, then permits a cross-project filename fallback

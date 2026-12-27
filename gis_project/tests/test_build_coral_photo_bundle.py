@@ -10,6 +10,7 @@ if __package__ and __package__.startswith("gis_project."):
         collect_photos,
         coordinate_file_for_project,
         load_unique_photo_coordinates,
+        load_master_annotations,
         selected_annotations,
     )
 else:
@@ -18,6 +19,7 @@ else:
         collect_photos,
         coordinate_file_for_project,
         load_unique_photo_coordinates,
+        load_master_annotations,
         selected_annotations,
     )
 
@@ -97,6 +99,31 @@ class CoralPhotoBundleTests(unittest.TestCase):
             )
             self.assertNotIn("p2", coordinates)
 
+    def test_master_annotations_accept_split_project_columns(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            master_csv = Path(temp_dir) / "master.csv"
+            with master_csv.open("w", newline="", encoding="utf-8") as file:
+                writer = csv.DictWriter(
+                    file,
+                    fieldnames=["bay", "taglab_project", "photo_filename", "class", "substrate"],
+                )
+                writer.writeheader()
+                writer.writerow(
+                    {
+                        "bay": "owner",
+                        "taglab_project": "survey_1",
+                        "photo_filename": "P1.JPG",
+                        "class": "DLAB",
+                        "substrate": "M2",
+                    }
+                )
+
+            annotations = load_master_annotations(master_csv)
+
+            self.assertEqual(
+                annotations[("owner/survey_1", "p1")][0]["substrate"], "M2"
+            )
+
     def test_builds_photos_and_gis_outputs_and_keeps_missing_gps(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
@@ -104,6 +131,7 @@ class CoralPhotoBundleTests(unittest.TestCase):
             project_dir = taglab_root / "owner" / "survey_1"
             coordinate_root = root / "coordinates"
             photo_root = root / "camera_offloads"
+            master_csv = root / "master_taglab_data.csv"
             output_dir = root / "bundle"
             project_dir.mkdir(parents=True)
             coordinate_root.mkdir()
@@ -154,6 +182,52 @@ class CoralPhotoBundleTests(unittest.TestCase):
                 writer = csv.DictWriter(file, fieldnames=["filename", "lat", "lon"])
                 writer.writeheader()
                 writer.writerow({"filename": "P1", "lat": "18.3", "lon": "-64.6"})
+            with master_csv.open("w", newline="", encoding="utf-8") as file:
+                fieldnames = [
+                    "project_folder",
+                    "photo_filename",
+                    "colony_id",
+                    "class",
+                    "substrate",
+                    "area_cm2",
+                    "perimeter_cm",
+                    "length_cm",
+                    "width_cm",
+                    "notes",
+                ]
+                writer = csv.DictWriter(file, fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerows(
+                    [
+                        {
+                            "project_folder": "owner/survey_1",
+                            "photo_filename": "P1",
+                            "colony_id": "7",
+                            "class": "DLAB",
+                            "substrate": "M2",
+                            "area_cm2": "1.0",
+                        },
+                        {
+                            "project_folder": "owner/survey_1",
+                            "photo_filename": "P1",
+                            "colony_id": "9",
+                            "class": "ORBI",
+                            "notes": "same genet",
+                        },
+                        {
+                            "project_folder": "owner/survey_1",
+                            "photo_filename": "P2",
+                            "colony_id": "10",
+                            "class": "PHAM",
+                        },
+                        {
+                            "project_folder": "owner/survey_1",
+                            "photo_filename": "P3",
+                            "colony_id": "11",
+                            "class": "PHAM",
+                        },
+                    ]
+                )
             override_path = root / "gps_coordinate_overrides.csv"
             with override_path.open("w", newline="", encoding="utf-8") as file:
                 writer = csv.DictWriter(
@@ -183,6 +257,7 @@ class CoralPhotoBundleTests(unittest.TestCase):
                 photo_root,
                 photo_base_url=None,
                 gps_overrides_path=override_path,
+                master_csv_path=master_csv,
             )
             report = build_bundle(output_dir, records)
 
@@ -193,7 +268,7 @@ class CoralPhotoBundleTests(unittest.TestCase):
             self.assertTrue((output_dir / "photos/owner/survey_1/P1.JPG").is_file())
             photos = json.loads((output_dir / "photos.json").read_text(encoding="utf-8"))
             self.assertEqual(photos[0]["classes"], ["DLAB", "ORBI"])
-            self.assertEqual(photos[0]["substrates"], ["R"])
+            self.assertEqual(photos[0]["substrates"], ["M2"])
             self.assertEqual(photos[1]["coordinate_match"], "track_timestamp")
             self.assertEqual(photos[1]["coordinate_source"], "test_gps.csv; timestamp match")
             self.assertIsNone(photos[2]["lat"])
@@ -201,7 +276,7 @@ class CoralPhotoBundleTests(unittest.TestCase):
                 (output_dir / "photo_points.geojson").read_text(encoding="utf-8")
             )
             self.assertEqual(len(geojson["features"]), 2)
-            self.assertEqual(geojson["features"][0]["properties"]["substrates"], ["R"])
+            self.assertEqual(geojson["features"][0]["properties"]["substrates"], ["M2"])
             self.assertEqual(
                 geojson["features"][0]["geometry"]["coordinates"], [-64.6, 18.3]
             )
@@ -215,7 +290,8 @@ class CoralPhotoBundleTests(unittest.TestCase):
             self.assertEqual({row["class"] for row in annotations}, {"DLAB", "ORBI", "PHAM"})
             dlab_row = next(row for row in annotations if row["class"] == "DLAB")
             orbi_row = next(row for row in annotations if row["class"] == "ORBI")
-            self.assertEqual(dlab_row["substrate"], "R")
+            self.assertEqual(dlab_row["substrate"], "M2")
+            self.assertEqual(dlab_row["area_cm2"], "1.0")
             self.assertEqual(dlab_row["notes"], "")
             self.assertEqual(orbi_row["substrate"], "")
             self.assertEqual(orbi_row["notes"], "same genet")

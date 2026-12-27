@@ -11732,7 +11732,7 @@
       "X": 2719,
       "Y": 1001,
       "Class": "Empty",
-      "Note": "",
+      "Note": "red idk",
       "Data": {}
      }
     ]
@@ -31970,7 +31970,7 @@
       "Id": 0,
       "X": 1750,
       "Y": 1608,
-      "Class": "Empty",
+      "Class": "PDIG",
       "Note": "",
       "Data": {}
      }

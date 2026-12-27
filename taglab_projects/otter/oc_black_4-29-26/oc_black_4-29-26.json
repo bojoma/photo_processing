@@ -1,5 +1,5 @@
 {
- "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/otter/oc_black_4-29-26_HAs wroNg DATE/oc_black_4-29-26_HAs wroNg DATE.json",
+ "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/otter/oc_black_4-29-26/oc_black_4-29-26.json",
  "working_area": null,
  "dictionary_name": "Margo_Coral_thesis_Dictionary",
  "dictionary_description": "Custom dictionary for Hurricane Hole surveys",
@@ -932,14 +932,22 @@
    ],
    "visible": true
   },
-   "MADR": {
-     "id": "MADR",
-     "name": "MADR",
-     "description": "Madracis spp.",
-     "fill": [64, 128, 255],
-     "border": [200, 200, 200],
-     "visible": true
-   }
+  "MADR": {
+   "id": "MADR",
+   "name": "MADR",
+   "description": null,
+   "fill": [
+    64,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  }
  },
  "images": [
   {
@@ -3058,28 +3066,6 @@
    "height": 3000,
    "annotations": {
     "regions": [
-     {
-      "bbox": [
-       1110,
-       1557,
-       11,
-       8
-      ],
-      "centroid": [
-       1563.5,
-       1115.0
-      ],
-      "area": 4.0,
-      "perimeter": 8.2,
-      "contour": "15650 11154 -30 0 -4 -4 4 -4 30 0 4 4 -4 4",
-      "inner contours": [],
-      "class name": "Empty",
-      "instance name": "region0",
-      "blob name": "c-0-1563.5x-1115.0y",
-      "id": 0,
-      "note": "",
-      "data": {}
-     },
      {
       "bbox": [
        1139,

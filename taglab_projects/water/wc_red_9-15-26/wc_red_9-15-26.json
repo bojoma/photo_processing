@@ -1,1924 +1,2183 @@
 {
-  "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/water/wc_red_9-15-26/wc_red_9-15-26.json",
-  "working_area": null,
-  "dictionary_name": "coral_dictionary",
-  "dictionary_description": "Custom dictionary for Hurricane Hole surveys",
-  "labels": {
-    "PDIG": {
-      "id": "PDIG",
-      "name": "PDIG",
-      "description": "digitate Porites",
-      "fill": [
-        128,
-        0,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SRAD": {
-      "id": "SRAD",
-      "name": "SRAD",
-      "description": "Siderastrea radians",
-      "fill": [
-        255,
-        128,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SSID": {
-      "id": "SSID",
-      "name": "SSID",
-      "description": "Siderastrea siderea",
-      "fill": [
-        128,
-        255,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PAST": {
-      "id": "PAST",
-      "name": "PAST",
-      "description": "Porites astreoides",
-      "fill": [
-        192,
-        64,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RPOR": {
-      "id": "RPOR",
-      "name": "RPOR",
-      "description": "Recruit_Poritidae",
-      "fill": [
-        255,
-        165,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RMUS": {
-      "id": "RMUS",
-      "name": "RMUS",
-      "description": "Recruit_Mussidae",
-      "fill": [
-        165,
-        255,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MARE": {
-      "id": "MARE",
-      "name": "MARE",
-      "description": "Manicina areolata",
-      "fill": [
-        128,
-        255,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "ORBI": {
-      "id": "ORBI",
-      "name": "ORBI",
-      "description": "Orbicella spp.",
-      "fill": [
-        64,
-        64,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "AAGA": {
-      "id": "AAGA",
-      "name": "AAGA",
-      "description": "Agaricia agaricites",
-      "fill": [
-        255,
-        255,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "ACER": {
-      "id": "ACER",
-      "name": "ACER",
-      "description": "Acropora cervicornis",
-      "fill": [
-        255,
-        0,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "AGAR": {
-      "id": "AGAR",
-      "name": "AGAR",
-      "description": "Agaricia spp.",
-      "fill": [
-        0,
-        255,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "ALAM": {
-      "id": "ALAM",
-      "name": "ALAM",
-      "description": "Agaricia lamarcki",
-      "fill": [
-        128,
-        255,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "APAL": {
-      "id": "APAL",
-      "name": "APAL",
-      "description": "Acropora palmata",
-      "fill": [
-        255,
-        128,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "ATEN": {
-      "id": "ATEN",
-      "name": "ATEN",
-      "description": "Agaricia tenuifolia",
-      "fill": [
-        0,
-        255,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "CLAR": {
-      "id": "CLAR",
-      "name": "CLAR",
-      "description": "Cladocora arbuscula",
-      "fill": [
-        0,
-        255,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "CNAT": {
-      "id": "CNAT",
-      "name": "CNAT",
-      "description": "Colpophyllia natans",
-      "fill": [
-        0,
-        128,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "DCYL": {
-      "id": "DCYL",
-      "name": "DCYL",
-      "description": "Dendrogyra cylindrus",
-      "fill": [
-        0,
-        0,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "DLAB": {
-      "id": "DLAB",
-      "name": "DLAB",
-      "description": "Diploria labyrinthiformis",
-      "fill": [
-        255,
-        0,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "DSTO": {
-      "id": "DSTO",
-      "name": "DSTO",
-      "description": "Dichocoenia stokesii",
-      "fill": [
-        128,
-        0,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "EFAS": {
-      "id": "EFAS",
-      "name": "EFAS",
-      "description": "Eusmilia fastigiata",
-      "fill": [
-        255,
-        0,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "FFRA": {
-      "id": "FFRA",
-      "name": "FFRA",
-      "description": "Favia fragum",
-      "fill": [
-        255,
-        128,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MCAV": {
-      "id": "MCAV",
-      "name": "MCAV",
-      "description": "Montastraea cavernosa",
-      "fill": [
-        0,
-        128,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MCOM": {
-      "id": "MCOM",
-      "name": "MCOM",
-      "description": "Millepora complanata",
-      "fill": [
-        255,
-        128,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MEAN": {
-      "id": "MEAN",
-      "name": "MEAN",
-      "description": "Meandrina spp.",
-      "fill": [
-        255,
-        255,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MILL": {
-      "id": "MILL",
-      "name": "MILL",
-      "description": "Millepora spp.",
-      "fill": [
-        128,
-        255,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MLAM": {
-      "id": "MLAM",
-      "name": "MLAM",
-      "description": "Mycetophyllia lamarckiana",
-      "fill": [
-        128,
-        0,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MMEA": {
-      "id": "MMEA",
-      "name": "MMEA",
-      "description": "Meandrina meandrites",
-      "fill": [
-        128,
-        128,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MYCE": {
-      "id": "MYCE",
-      "name": "MYCE",
-      "description": "Mycetophyllia spp.",
-      "fill": [
-        128,
-        128,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "OANN": {
-      "id": "OANN",
-      "name": "OANN",
-      "description": "Orbicella annularis",
-      "fill": [
-        64,
-        64,
-        64
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "ODIF": {
-      "id": "ODIF",
-      "name": "ODIF",
-      "description": "Oculina diffusa",
-      "fill": [
-        192,
-        192,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "OFAV": {
-      "id": "OFAV",
-      "name": "OFAV",
-      "description": "Orbicella faveolata",
-      "fill": [
-        192,
-        64,
-        64
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "OFRA": {
-      "id": "OFRA",
-      "name": "OFRA",
-      "description": "Orbicella franksi",
-      "fill": [
-        64,
-        192,
-        64
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PCLI": {
-      "id": "PCLI",
-      "name": "PCLI",
-      "description": "Pseudodiploria clivosa",
-      "fill": [
-        192,
-        192,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PDIV": {
-      "id": "PDIV",
-      "name": "PDIV",
-      "description": "Porites divaricata",
-      "fill": [
-        64,
-        192,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PFUR": {
-      "id": "PFUR",
-      "name": "PFUR",
-      "description": "Porites furcata",
-      "fill": [
-        255,
-        192,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PHAM": {
-      "id": "PHAM",
-      "name": "PHAM",
-      "description": "Phyllangia americana",
-      "fill": [
-        192,
-        192,
-        64
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PORI": {
-      "id": "PORI",
-      "name": "PORI",
-      "description": "Porites spp.",
-      "fill": [
-        0,
-        128,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PPOR": {
-      "id": "PPOR",
-      "name": "PPOR",
-      "description": "Porites porites",
-      "fill": [
-        192,
-        255,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "PSTR": {
-      "id": "PSTR",
-      "name": "PSTR",
-      "description": "Pseudodiploria strigosa",
-      "fill": [
-        255,
-        255,
-        192
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RACR": {
-      "id": "RACR",
-      "name": "RACR",
-      "description": "Recruit_Acroporidae",
-      "fill": [
-        255,
-        0,
-        165
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RAGA": {
-      "id": "RAGA",
-      "name": "RAGA",
-      "description": "Recruit_Agariciidae",
-      "fill": [
-        0,
-        255,
-        165
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RFAV": {
-      "id": "RFAV",
-      "name": "RFAV",
-      "description": "Recruit_Faviidae",
-      "fill": [
-        255,
-        128,
-        64
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RMEA": {
-      "id": "RMEA",
-      "name": "RMEA",
-      "description": "Recruit_Meandrinidae",
-      "fill": [
-        165,
-        165,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RMER": {
-      "id": "RMER",
-      "name": "RMER",
-      "description": "Recruit_Merulinidae",
-      "fill": [
-        165,
-        0,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RMIL": {
-      "id": "RMIL",
-      "name": "RMIL",
-      "description": "Recruit_Milleporidae",
-      "fill": [
-        165,
-        255,
-        165
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RSID": {
-      "id": "RSID",
-      "name": "RSID",
-      "description": "Recruit_Siderastreidae",
-      "fill": [
-        0,
-        165,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "RUNC": {
-      "id": "RUNC",
-      "name": "RUNC",
-      "description": "Recruit_Unknown",
-      "fill": [
-        128,
-        128,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SBOU": {
-      "id": "SBOU",
-      "name": "SBOU",
-      "description": "Solenastrea bournoni",
-      "fill": [
-        255,
-        255,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SCUB": {
-      "id": "SCUB",
-      "name": "SCUB",
-      "description": "Scolymia cubensis",
-      "fill": [
-        255,
-        192,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SIDE": {
-      "id": "SIDE",
-      "name": "SIDE",
-      "description": "Siderastrea spp.",
-      "fill": [
-        128,
-        128,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SINT": {
-      "id": "SINT",
-      "name": "SINT",
-      "description": "Stephanocoenia intersepta",
-      "fill": [
-        128,
-        255,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SIST": {
-      "id": "SIST",
-      "name": "SIST",
-      "description": "Siderastrea stellata",
-      "fill": [
-        128,
-        128,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SLAC": {
-      "id": "SLAC",
-      "name": "SLAC",
-      "description": "Scolymia lacera",
-      "fill": [
-        192,
-        255,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "SOLE": {
-      "id": "SOLE",
-      "name": "SOLE",
-      "description": "Solenastrea spp.",
-      "fill": [
-        255,
-        128,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "TCOC": {
-      "id": "TCOC",
-      "name": "TCOC",
-      "description": "Tubastraea coccinea",
-      "fill": [
-        255,
-        64,
-        0
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "TUBA": {
-      "id": "TUBA",
-      "name": "TUBA",
-      "description": "Tubastrea aurea",
-      "fill": [
-        0,
-        0,
-        128
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "UNK": {
-      "id": "UNK",
-      "name": "UNK",
-      "description": "Unidentified",
-      "fill": [
-        255,
-        0,
-        255
-      ],
-      "border": [
-        200,
-        200,
-        200
-      ],
-      "visible": true
-    },
-    "MADR": {
-      "id": "MADR",
-      "name": "MADR",
-      "description": "Madracis spp.",
-      "fill": [64, 128, 255],
-      "border": [200, 200, 200],
-      "visible": true
-    }
+ "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/photo_processing/taglab_projects/water/wc_red_9-15-26/wc_red_9-15-26.json",
+ "working_area": null,
+ "dictionary_name": "coral_dictionary",
+ "dictionary_description": "Custom dictionary for Hurricane Hole surveys",
+ "labels": {
+  "PDIG": {
+   "id": "PDIG",
+   "name": "PDIG",
+   "description": null,
+   "fill": [
+    128,
+    0,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
   },
-  "images": [
+  "SRAD": {
+   "id": "SRAD",
+   "name": "SRAD",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SSID": {
+   "id": "SSID",
+   "name": "SSID",
+   "description": null,
+   "fill": [
+    128,
+    255,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PAST": {
+   "id": "PAST",
+   "name": "PAST",
+   "description": null,
+   "fill": [
+    192,
+    64,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RPOR": {
+   "id": "RPOR",
+   "name": "RPOR",
+   "description": null,
+   "fill": [
+    255,
+    165,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RMUS": {
+   "id": "RMUS",
+   "name": "RMUS",
+   "description": null,
+   "fill": [
+    165,
+    255,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MARE": {
+   "id": "MARE",
+   "name": "MARE",
+   "description": null,
+   "fill": [
+    128,
+    255,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "ORBI": {
+   "id": "ORBI",
+   "name": "ORBI",
+   "description": null,
+   "fill": [
+    64,
+    64,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "AAGA": {
+   "id": "AAGA",
+   "name": "AAGA",
+   "description": null,
+   "fill": [
+    255,
+    255,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "ACER": {
+   "id": "ACER",
+   "name": "ACER",
+   "description": null,
+   "fill": [
+    255,
+    0,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "AGAR": {
+   "id": "AGAR",
+   "name": "AGAR",
+   "description": null,
+   "fill": [
+    0,
+    255,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "ALAM": {
+   "id": "ALAM",
+   "name": "ALAM",
+   "description": null,
+   "fill": [
+    128,
+    255,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "APAL": {
+   "id": "APAL",
+   "name": "APAL",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "ATEN": {
+   "id": "ATEN",
+   "name": "ATEN",
+   "description": null,
+   "fill": [
+    0,
+    255,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "CLAR": {
+   "id": "CLAR",
+   "name": "CLAR",
+   "description": null,
+   "fill": [
+    0,
+    255,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "CNAT": {
+   "id": "CNAT",
+   "name": "CNAT",
+   "description": null,
+   "fill": [
+    0,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "DCYL": {
+   "id": "DCYL",
+   "name": "DCYL",
+   "description": null,
+   "fill": [
+    0,
+    0,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "DLAB": {
+   "id": "DLAB",
+   "name": "DLAB",
+   "description": null,
+   "fill": [
+    255,
+    0,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "DSTO": {
+   "id": "DSTO",
+   "name": "DSTO",
+   "description": null,
+   "fill": [
+    128,
+    0,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "EFAS": {
+   "id": "EFAS",
+   "name": "EFAS",
+   "description": null,
+   "fill": [
+    255,
+    0,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "FFRA": {
+   "id": "FFRA",
+   "name": "FFRA",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MCAV": {
+   "id": "MCAV",
+   "name": "MCAV",
+   "description": null,
+   "fill": [
+    0,
+    128,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MCOM": {
+   "id": "MCOM",
+   "name": "MCOM",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MEAN": {
+   "id": "MEAN",
+   "name": "MEAN",
+   "description": null,
+   "fill": [
+    255,
+    255,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MILL": {
+   "id": "MILL",
+   "name": "MILL",
+   "description": null,
+   "fill": [
+    128,
+    255,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MLAM": {
+   "id": "MLAM",
+   "name": "MLAM",
+   "description": null,
+   "fill": [
+    128,
+    0,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MMEA": {
+   "id": "MMEA",
+   "name": "MMEA",
+   "description": null,
+   "fill": [
+    128,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MYCE": {
+   "id": "MYCE",
+   "name": "MYCE",
+   "description": null,
+   "fill": [
+    128,
+    128,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "OANN": {
+   "id": "OANN",
+   "name": "OANN",
+   "description": null,
+   "fill": [
+    64,
+    64,
+    64
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "ODIF": {
+   "id": "ODIF",
+   "name": "ODIF",
+   "description": null,
+   "fill": [
+    192,
+    192,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "OFAV": {
+   "id": "OFAV",
+   "name": "OFAV",
+   "description": null,
+   "fill": [
+    192,
+    64,
+    64
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "OFRA": {
+   "id": "OFRA",
+   "name": "OFRA",
+   "description": null,
+   "fill": [
+    64,
+    192,
+    64
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PCLI": {
+   "id": "PCLI",
+   "name": "PCLI",
+   "description": null,
+   "fill": [
+    192,
+    192,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PDIV": {
+   "id": "PDIV",
+   "name": "PDIV",
+   "description": null,
+   "fill": [
+    64,
+    192,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PFUR": {
+   "id": "PFUR",
+   "name": "PFUR",
+   "description": null,
+   "fill": [
+    255,
+    192,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PHAM": {
+   "id": "PHAM",
+   "name": "PHAM",
+   "description": null,
+   "fill": [
+    192,
+    192,
+    64
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PORI": {
+   "id": "PORI",
+   "name": "PORI",
+   "description": null,
+   "fill": [
+    0,
+    128,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PPOR": {
+   "id": "PPOR",
+   "name": "PPOR",
+   "description": null,
+   "fill": [
+    192,
+    255,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "PSTR": {
+   "id": "PSTR",
+   "name": "PSTR",
+   "description": null,
+   "fill": [
+    255,
+    255,
+    192
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RACR": {
+   "id": "RACR",
+   "name": "RACR",
+   "description": null,
+   "fill": [
+    255,
+    0,
+    165
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RAGA": {
+   "id": "RAGA",
+   "name": "RAGA",
+   "description": null,
+   "fill": [
+    0,
+    255,
+    165
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RFAV": {
+   "id": "RFAV",
+   "name": "RFAV",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    64
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RMEA": {
+   "id": "RMEA",
+   "name": "RMEA",
+   "description": null,
+   "fill": [
+    165,
+    165,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RMER": {
+   "id": "RMER",
+   "name": "RMER",
+   "description": null,
+   "fill": [
+    165,
+    0,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RMIL": {
+   "id": "RMIL",
+   "name": "RMIL",
+   "description": null,
+   "fill": [
+    165,
+    255,
+    165
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RSID": {
+   "id": "RSID",
+   "name": "RSID",
+   "description": null,
+   "fill": [
+    0,
+    165,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "RUNC": {
+   "id": "RUNC",
+   "name": "RUNC",
+   "description": null,
+   "fill": [
+    128,
+    128,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SBOU": {
+   "id": "SBOU",
+   "name": "SBOU",
+   "description": null,
+   "fill": [
+    255,
+    255,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SCUB": {
+   "id": "SCUB",
+   "name": "SCUB",
+   "description": null,
+   "fill": [
+    255,
+    192,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SIDE": {
+   "id": "SIDE",
+   "name": "SIDE",
+   "description": null,
+   "fill": [
+    128,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SINT": {
+   "id": "SINT",
+   "name": "SINT",
+   "description": null,
+   "fill": [
+    128,
+    255,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SIST": {
+   "id": "SIST",
+   "name": "SIST",
+   "description": null,
+   "fill": [
+    128,
+    128,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SLAC": {
+   "id": "SLAC",
+   "name": "SLAC",
+   "description": null,
+   "fill": [
+    192,
+    255,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "SOLE": {
+   "id": "SOLE",
+   "name": "SOLE",
+   "description": null,
+   "fill": [
+    255,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "TCOC": {
+   "id": "TCOC",
+   "name": "TCOC",
+   "description": null,
+   "fill": [
+    255,
+    64,
+    0
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "TUBA": {
+   "id": "TUBA",
+   "name": "TUBA",
+   "description": null,
+   "fill": [
+    0,
+    0,
+    128
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "UNK": {
+   "id": "UNK",
+   "name": "UNK",
+   "description": null,
+   "fill": [
+    255,
+    0,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "MADR": {
+   "id": "MADR",
+   "name": "MADR",
+   "description": null,
+   "fill": [
+    64,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  },
+  "Empty": {
+   "id": "Empty",
+   "name": "Empty",
+   "description": null,
+   "fill": [
+    127,
+    127,
+    127
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  }
+ },
+ "images": [
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
     {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150139.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150139",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150140.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150140",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150141.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150141",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150142.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150142",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150143.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150143",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150144.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150144",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150145.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150145",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150146.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150146",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150147.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150147",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150148.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150148",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150149.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150149",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150150.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150150",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150151.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150151",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150152.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150152",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150153.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150153",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150154.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150154",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150155.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150155",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150156.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150156",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150157.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150157",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150158.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150158",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150159.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150159",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150160.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150160",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150161.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150161",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150162.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150162",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150163.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150163",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150164.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150164",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150165.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150165",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150166.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150166",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150167.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150167",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150168.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150168",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150169.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150169",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
-    },
-    {
-      "rect": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "map_px_to_mm_factor": "1",
-      "width": 4000,
-      "height": 3000,
-      "annotations": {
-        "regions": [],
-        "points": []
-      },
-      "layers": [],
-      "channels": [
-        {
-          "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150170.JPG",
-          "type": "RGB"
-        }
-      ],
-      "id": "P4AD0883",
-      "name": "P9150170",
-      "workspace": [],
-      "export_dataset_area": [],
-      "acquisition_date": "2026-11-07",
-      "georef_filename": "",
-      "metadata": {},
-      "sampling_areas": [],
-      "grid": null
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150139.JPG",
+     "type": "RGB"
     }
-  ],
-  "spatial_reference_system": null,
-  "metadata": {}
+   ],
+   "id": "P4AD0883",
+   "name": "P9150139",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150140.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150140",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150141.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150141",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150142.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150142",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150143.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150143",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150144.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150144",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150145.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150145",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": [
+     {
+      "Id": 0,
+      "X": 1804,
+      "Y": 1966,
+      "Class": "ORBI",
+      "Note": "",
+      "Data": {}
+     }
+    ]
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150146.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150146",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": [
+     {
+      "Id": 0,
+      "X": 837,
+      "Y": 1486,
+      "Class": "ORBI",
+      "Note": "",
+      "Data": {}
+     }
+    ]
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150147.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150147",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150148.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150148",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": 0.051,
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [
+     {
+      "bbox": [
+       1469,
+       1791,
+       440,
+       432
+      ],
+      "centroid": [
+       2012.2,
+       1692.6
+      ],
+      "area": 121594.0,
+      "perimeter": 1446.0,
+      "contour": "20460 18984 -90 0 -10 -10 -80 0 -10 10 -70 0 -10 -10 -40 0 -10 -10 -30 0 -10 -10 -30 0 -10 -10 -40 0 -10 -10 -80 0 -10 -10 -60 0 -10 -10 -30 0 -10 -10 -40 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -10 0 -20 -20 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -20 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -20 -10 0 -20 -20 -10 0 -20 -20 -10 0 -20 -20 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -20 -10 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -30 0 -10 -10 -30 0 -10 -10 -20 0 -10 -10 -20 0 -30 -30 -10 0 -24 -24 0 -10 -40 -40 0 -10 -30 -30 0 -10 -20 -20 0 -10 -40 -40 0 -10 -20 -20 0 -10 -10 -10 0 -10 -10 -10 0 -20 -10 -10 0 -140 10 -10 0 -30 10 -10 0 -50 -10 -10 0 -10 -10 -10 0 -30 -10 -10 0 -80 20 -20 0 -10 10 -10 0 -10 40 -40 0 -10 10 -10 0 -60 -10 -10 0 -10 -20 -20 0 -10 -10 -10 0 -10 -10 -10 0 -20 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -20 -20 0 -10 -6 -6 -10 0 -4 -4 0 -10 -10 -10 0 -10 -20 -20 0 -20 -10 -10 0 -20 -10 -10 0 -20 -10 -10 0 -10 -10 -10 0 -20 -10 -10 0 -30 -10 -10 0 -60 -10 -10 0 -20 -10 -10 0 -20 -10 -10 0 -30 -10 -10 0 -70 -10 -10 0 -10 -46 -46 -10 0 -24 -24 0 -10 -46 -46 -10 0 -30 -30 -10 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -30 0 -10 -10 -70 0 -10 10 -20 0 -10 10 -20 0 -10 10 -20 0 -10 10 -44 -44 0 -10 -30 -30 0 -10 -30 -30 0 -20 -10 -10 0 -120 10 -10 0 -30 10 -10 0 -30 10 -10 0 -30 10 -10 0 -20 10 -10 0 -20 10 -10 0 -10 10 -10 0 -20 10 -10 0 -10 10 -10 0 -20 10 -10 0 -50 10 -10 0 -130 10 -10 0 -30 10 -10 0 -10 10 -10 0 -10 10 -10 0 -10 30 -30 0 -10 20 -20 0 -10 40 -40 0 -10 44 -44 10 0 66 -66 0 -10 20 -20 0 -10 30 -30 0 -30 10 -10 0 -20 10 -10 0 -10 10 -10 0 -10 30 -30 0 -10 114 -114 10 0 36 -36 0 -10 60 -60 0 -10 44 -44 10 0 76 -76 0 -10 40 -40 0 -10 30 -30 0 -10 44 -44 10 0 10 -10 10 0 10 -10 40 0 10 -10 60 0 10 -10 50 0 10 -10 40 0 10 -10 20 0 10 -10 20 0 10 -10 10 0 20 -20 10 0 20 -20 10 0 10 -10 20 0 10 -10 20 0 10 -10 30 0 10 -10 20 0 10 -10 20 0 10 -10 40 0 10 -10 40 0 10 -10 30 0 10 -10 20 0 10 -10 20 0 10 -10 10 0 10 10 10 0 20 20 10 0 50 50 20 0 10 10 50 0 10 -10 30 0 10 -10 10 0 20 -20 10 0 20 -20 10 0 10 -10 10 0 20 -20 10 0 10 -10 30 0 10 -10 160 0 10 10 10 0 34 34 0 20 10 10 0 30 10 10 0 30 10 10 0 10 10 10 0 20 10 10 0 20 10 10 0 10 10 10 0 10 66 66 10 0 20 20 10 0 10 10 110 0 44 44 0 10 10 10 0 20 10 10 0 30 10 10 0 20 10 10 0 10 10 10 0 30 10 10 0 30 10 10 0 10 10 10 0 10 10 10 0 10 30 30 0 10 10 10 0 10 10 10 0 20 26 26 10 0 10 10 10 0 20 20 10 0 10 10 10 0 40 40 10 0 90 90 10 0 20 20 10 0 20 20 10 0 20 20 10 0 10 10 10 0 10 10 10 0 10 10 10 0 10 10 10 0 34 34 0 10 20 20 0 20 10 10 0 10 76 76 10 0 60 60 10 0 20 20 10 0 40 40 10 0 34 34 0 10 20 20 0 10 30 30 0 10 46 46 10 0 10 10 10 0 10 10 20 0 10 10 10 0 10 10 10 0 20 20 10 0 20 20 10 0 74 74 0 10 20 20 0 10 20 20 0 10 10 10 0 10 20 20 0 10 50 50 0 10 20 20 0 10 10 10 0 10 10 10 0 10 20 20 0 10 10 10 0 10 10 10 0 10 20 20 0 10 20 20 0 10 30 30 0 10 10 10 0 10 20 20 0 10 10 10 0 10 10 10 0 10 10 10 0 30 10 10 0 40 10 10 0 50 10 10 0 120 -10 10 10 10 0 60 10 10 0 20 10 10 0 10 10 10 0 10 10 10 0 10 10 10 0 40 10 10 0 60 10 10 0 60 -10 10 0 10 -10 10 0 10 -30 30 0 10 -10 10 0 10 -10 10 0 10 -10 10 0 40 -10 10 0 30 -10 10 0 10 -10 10 0 10 -20 20 0 10 -10 10 0 10 -20 20 0 10 -10 10 0 20 -10 10 0 20 -10 10 0 10 -10 10 0 10 -10 10 0 10 -14 14 -10 0 -10 10 -10 0 -10 10 -10 0 -10 10 -10 0 -70 70 -10 0 -16 16 0 10 -20 20 0 10 -80 80 0 10 -30 30 0 10 -40 40 0 10 -50 50 0 10 -20 20 0 10 -10 10 0 10 -54 54 -10 0 -10 10 -20 0 -10 10 -20 0 -10 10 -20 0 -10 10 -20 0 -10 10 -10 0 -10 10 -10 0 -26 26 0 10 -10 10 0 10 -10 10 0 40 -10 10 0 10 -10 10 0 10 -20 20 0 10 -4 4 -10 0 -10 10 -90 0 -10 10 -20 0 -10 10 -10 0 -30 30 -130 0 -10 10 -60 0 -10 -10 -30 0 -10 -10 -50 0 -10 10 -20 0 -10 10 -30 0 -10 10 -20 0 -10 10 -20 0 -10 10 -10 0 -60 60 -10 0 -10 10 -10 0 -10 10 -20 0 -10 10 -20 0 -10 10 -20 0 -10 10 -30 0 -10 10",
+      "inner contours": [],
+      "class name": "FFRA",
+      "instance name": "region0",
+      "blob name": "c-0-2012.3x-1692.7y",
+      "id": 0,
+      "note": "",
+      "data": {
+       "areaConvex": 335.9,
+       "areaBBox": 478.6,
+       "majSideRectangle": 22.5,
+       "minSideRectangle": 18.0,
+       "orientationRectangle": -46.07,
+       "majAxisEllipse": 23.5,
+       "minAxisEllipse": 17.5,
+       "orientationEllipse": -49.92,
+       "eccentricityEllipse": 0.66
+      }
+     }
+    ],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150149.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150149",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150150.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150150",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150151.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150151",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": 0.035,
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [
+     {
+      "bbox": [
+       1590,
+       1456,
+       357,
+       380
+      ],
+      "centroid": [
+       1650.8,
+       1787.6
+      ],
+      "area": 99469.0,
+      "perimeter": 1317.8,
+      "contour": "16740 19674 -100 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -50 0 -10 -10 -110 0 -10 10 -40 0 -10 10 -140 0 -10 -10 -70 0 -10 -10 -50 0 -10 -10 -20 0 -10 -10 -50 0 -10 10 -80 0 -10 -10 -40 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -30 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -20 -20 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -40 -40 -10 0 -20 -20 -10 0 -10 -10 -30 0 -10 -10 -30 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -50 0 -24 -24 0 -30 -10 -10 0 -40 -10 -10 0 -20 -46 -46 -30 0 -10 -10 -40 0 -10 10 -14 -14 0 -40 -10 -10 0 -40 -30 -30 0 -10 -36 -36 -10 0 -64 -64 0 -10 -10 -10 0 -10 -10 -10 0 -30 -10 -10 0 -10 10 -10 0 -10 10 -10 0 -10 20 -20 0 -10 10 -10 0 -10 10 -10 0 -10 10 -10 0 -10 20 -20 0 -10 10 -10 0 -10 10 -10 0 -10 10 -10 0 -20 10 -10 0 -30 10 -10 0 -20 10 -10 0 -20 10 -10 0 -30 10 -10 0 -20 40 -40 0 -10 20 -20 0 -10 10 -10 0 -10 64 -64 10 0 50 -50 10 0 70 -70 10 0 30 -30 10 0 26 -26 0 -10 20 -20 0 -30 10 -10 0 -40 10 -10 0 -100 10 -10 0 -60 10 -10 0 -50 -10 -10 0 -50 -10 -10 0 -20 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -40 -40 0 -20 -10 -10 0 -10 -20 -20 0 -70 10 -10 0 -20 10 -10 0 -10 10 -10 0 -20 10 -10 0 -20 10 -10 0 -10 10 -10 0 -10 54 -54 10 0 20 -20 10 0 30 -30 10 0 10 -10 10 0 56 -56 0 -10 10 -10 0 -30 10 -10 0 -50 10 -10 0 -70 -10 -10 0 -30 -10 -10 0 -10 -26 -26 -10 0 -10 -10 -110 0 -10 -10 -10 0 -10 -10 -10 0 -14 -14 0 -80 10 -10 0 -30 10 -10 0 -10 10 -10 0 -20 30 -30 0 -10 64 -64 10 0 10 -10 20 0 10 -10 10 0 10 -10 10 0 56 -56 0 -10 14 -14 10 0 36 -36 0 -10 14 -14 10 0 80 -80 10 0 10 -10 10 0 10 -10 20 0 10 -10 10 0 10 -10 30 0 10 -10 50 0 10 -10 20 0 10 -10 30 0 10 -10 20 0 10 -10 30 0 10 -10 20 0 10 -10 30 0 10 -10 40 0 10 -10 40 0 10 10 30 0 10 10 20 0 10 10 10 0 10 10 20 0 10 10 50 0 10 -10 10 0 40 -40 20 0 10 -10 20 0 10 -10 10 0 10 -10 10 0 20 -20 10 0 10 -10 20 0 10 -10 30 0 10 -10 20 0 10 -10 40 0 10 -10 190 0 10 10 50 0 10 10 10 0 10 10 20 0 10 10 20 0 10 10 20 0 10 10 10 0 10 10 10 0 10 10 10 0 10 10 20 0 10 10 10 0 10 10 20 0 10 10 10 0 10 10 20 0 10 10 20 0 10 10 10 0 10 10 10 0 10 10 20 0 10 10 10 0 10 10 10 0 10 10 20 0 10 10 50 0 10 10 40 0 10 10 20 0 10 10 20 0 10 10 10 0 40 40 10 0 20 20 10 0 10 10 10 0 10 10 20 0 10 10 10 0 10 10 10 0 24 24 0 20 10 10 0 20 10 10 0 10 20 20 0 10 40 40 0 10 30 30 0 10 20 20 0 10 20 20 0 10 10 10 0 20 10 10 0 20 10 10 0 20 20 20 0 10 10 10 0 10 20 20 0 10 10 10 0 10 10 10 0 10 10 10 0 30 10 10 0 60 10 10 0 30 10 10 0 30 10 10 0 20 10 10 0 30 10 10 0 10 10 10 0 10 10 10 0 20 10 10 0 40 10 10 0 40 10 10 0 10 10 10 0 20 10 10 0 20 10 10 0 20 10 10 0 10 10 10 0 20 10 10 0 70 -10 10 0 30 -10 10 0 20 -10 10 0 30 -10 10 0 50 10 10 0 10 10 10 0 40 10 10 0 40 -10 10 0 30 -10 10 0 20 -10 10 0 10 -10 10 0 20 -10 10 0 10 -10 10 0 10 -10 10 0 10 -10 10 0 130 10 10 0 20 10 10 0 10 10 10 0 20 10 10 0 20 10 10 0 30 10 10 0 30 10 10 0 30 10 10 0 60 10 10 0 170 -10 10 0 100 -10 10 0 70 -10 10 0 110 -10 10 0 50 -10 10 0 40 -10 10 0 30 -10 10 0 30 -10 10 0 30 -10 10 0 30 -10 10 0 10 -10 10 0 10 -24 24 -10 0 -36 36 0 10 -10 10 0 10 -34 34 -10 0 -10 10 -30 0 -10 10 -30 0 -10 10 -10 0 -10 10 -10 0 -30 30 -10 0 -30 30 -10 0 -10 10 -40 0 -10 10 -60 0 -10 10 -90 0 -10 10 -50 0 -10 10 -80 0 -10 10 -150 0 -10 10 -40 0 -10 10 -20 0 -10 10 -20 0 -10 10 -10 0 -36 36 0 10 -10 10 0 10 -24 24 -10 0 -10 10 -30 0 -10 10 -30 0 -30 30 -10 0 -40 40 -20 0 -10 10",
+      "inner contours": [],
+      "class name": "FFRA",
+      "instance name": "region0",
+      "blob name": "c-0-1650.8x-1787.6y",
+      "id": 0,
+      "note": "",
+      "data": {
+       "areaConvex": 129.3,
+       "areaBBox": 159.9,
+       "majSideRectangle": 13.1,
+       "minSideRectangle": 11.9,
+       "orientationRectangle": 76.03,
+       "majAxisEllipse": 13.6,
+       "minAxisEllipse": 11.8,
+       "orientationEllipse": 74.9,
+       "eccentricityEllipse": 0.5
+      }
+     }
+    ],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150152.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150152",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150153.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150153",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150154.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150154",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150155.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150155",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150156.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150156",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150157.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150157",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150158.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150158",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150159.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150159",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150160.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150160",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150161.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150161",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150162.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150162",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150163.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150163",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": [
+     {
+      "Id": 0,
+      "X": 2473,
+      "Y": 1373,
+      "Class": "Empty",
+      "Note": "better CNAT? photo",
+      "Data": {}
+     }
+    ]
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150164.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150164",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150165.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150165",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": 0.044,
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [
+     {
+      "bbox": [
+       979,
+       1703,
+       543,
+       539
+      ],
+      "centroid": [
+       1984.2,
+       1229.8
+      ],
+      "area": 209012.0,
+      "perimeter": 1860.1,
+      "contour": "19830 15154 -20 0 -10 -10 -90 0 -10 -10 -40 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -10 0 -80 -80 -10 0 -10 -10 -10 0 -10 -10 -50 0 -10 -10 -30 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -20 -10 0 -10 -10 -10 0 -20 -20 -10 0 -30 -30 -10 0 -24 -24 0 -10 -40 -40 0 -10 -30 -30 0 -10 -10 -10 0 -10 -10 -10 0 -10 -20 -20 0 -10 -20 -20 0 -10 -6 -6 -10 0 -20 -20 -10 0 -10 -10 -20 0 -10 -10 -20 0 -20 -20 -10 0 -24 -24 0 -10 -10 -10 0 -10 -80 -80 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -56 -56 -10 0 -20 -20 -10 0 -4 -4 0 -10 -20 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -10 -10 0 -60 -10 -10 0 -80 -10 -10 0 -50 -6 -6 -40 0 -20 -20 -20 0 -10 -10 -10 0 -44 -44 0 -10 -20 -20 0 -30 -10 -10 0 -10 -16 -16 -10 0 -10 -10 -10 0 -4 -4 -20 -20 0 -10 -10 -10 0 -10 -26 -26 -20 0 -10 -10 -10 0 -14 -14 10 -10 0 -20 -6 -6 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -4 -4 0 -10 -6 -6 -10 0 -14 -14 -10 -10 0 -10 -40 -40 0 -10 -10 -10 0 -10 -66 -66 -10 0 -10 -10 -20 0 -10 -10 -10 0 -10 -10 -20 0 -10 -10 -20 0 -10 -10 -10 0 -24 -24 0 -10 -10 -10 0 -20 -10 -10 0 -10 -10 -10 0 -30 -10 -10 0 -30 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -20 -20 0 -10 -30 -30 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -20 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -20 -20 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -10 -30 -30 0 -10 -10 -10 0 -10 -10 -10 0 -10 -10 -10 0 -20 -10 -10 0 -20 -10 -10 0 -10 -10 -10 0 -10 -16 -16 -40 0 -94 -94 0 -10 -10 -10 0 -10 -20 -20 0 -10 -30 -30 0 -10 -10 -10 0 -10 -20 -20 0 -10 -30 -30 0 -10 -10 -10 0 -10 -10 -10 0 -30 -10 -10 0 -10 10 -10 0 -30 10 -10 0 -40 -10 -10 0 -10 -10 -10 0 -30 -10 -10 0 -10 10 -10 0 -20 -10 -10 0 -30 -10 -10 0 -10 -40 -40 0 -30 10 -10 0 -10 10 -10 0 -30 10 -10 -10 -10 0 -210 10 -10 0 -30 10 -10 0 -30 10 -10 0 -30 10 -10 0 -30 -10 -10 0 -20 -20 -20 0 -10 -10 -10 0 -120 10 -10 0 -20 20 -20 0 -10 10 -10 0 -10 4 -4 10 0 6 -6 10 -10 0 -10 10 -10 0 -30 10 -10 0 -20 10 -10 0 -10 -10 -10 0 -30 10 -10 0 -30 10 -10 0 -10 40 -40 0 -10 30 -30 0 -10 30 -30 0 -10 30 -30 0 -10 10 -10 0 -10 10 -10 0 -10 10 -10 0 -20 34 -34 10 0 96 -96 0 -10 10 -10 0 -20 10 -10 0 -20 10 -10 0 -40 10 -10 0 -30 10 -10 0 -10 10 -10 0 -10 10 -10 0 -10 54 -54 20 0 46 -46 0 -10 34 -34 20 0 10 -10 20 0 10 -10 50 0 10 -10 30 0 10 -10 10 0 30 -30 10 0 16 -16 0 -10 24 -24 10 0 10 -10 10 0 10 -10 90 0 10 10 20 0 114 114 0 10 20 20 0 10 10 10 0 10 16 16 20 0 10 10 40 0 10 10 40 0 10 10 20 0 10 10 50 0 76 -76 0 -10 54 -54 10 0 20 -20 10 0 10 -10 20 0 10 -10 80 0 10 -10 20 0 10 -10 20 0 36 -36 0 -10 4 -4 10 0 20 -20 150 0 10 -10 10 0 20 -20 16 -16 0 -10 14 -14 10 0 10 -10 10 0 10 -10 10 10 60 0 10 -10 40 0 10 -10 70 0 20 -20 10 0 16 -16 0 -10 14 -14 10 0 10 -10 70 0 10 10 50 0 10 -10 30 0 10 -10 80 0 10 10 20 0 10 10 30 0 10 10 50 0 10 10 50 0 10 10 20 0 10 10 10 0 40 40 10 0 10 10 10 -10 40 0 10 10 10 0 20 20 10 0 30 30 10 0 10 10 30 0 10 10 30 0 10 10 10 0 10 10 10 0 10 10 10 0 10 10 20 0 10 10 130 0 4 4 0 10 20 20 0 10 6 6 10 0 10 10 30 0 10 10 20 0 10 -10 20 0 10 -10 90 0 10 -10 40 0 10 -10 40 0 10 -10 20 0 10 10 80 0 10 -10 30 0 10 -10 60 0 10 -10 120 0 20 20 10 0 10 10 10 0 20 20 10 0 10 10 10 0 20 20 10 0 10 10 10 0 20 20 30 0 10 10 30 0 10 10 20 0 10 10 10 0 40 40 20 0 10 10 20 0 10 10 10 0 20 20 10 0 44 44 0 20 26 26 10 0 20 20 40 0 14 14 0 10 6 6 10 0 14 14 0 10 20 20 0 10 30 30 0 10 10 10 0 10 10 10 0 10 6 6 10 0 30 30 10 0 10 10 10 0 24 24 0 10 36 36 10 0 44 44 0 10 10 10 0 10 10 10 0 10 50 50 0 10 10 10 0 10 10 10 0 10 20 20 0 20 10 10 0 30 10 10 0 10 10 10 0 10 26 26 10 0 20 20 10 0 34 34 0 20 10 10 0 90 10 10 0 10 10 10 0 30 10 10 0 20 10 10 0 30 10 10 0 40 10 10 0 110 10 10 0 20 10 10 0 20 10 10 0 10 20 20 0 20 10 10 0 40 10 10 -10 10 0 30 -10 10 0 10 -10 10 0 10 -10 10 0 20 -10 10 0 60 -10 10 0 20 10 10 0 170 -10 10 0 10 -10 10 0 30 -10 10 0 20 -10 10 0 10 -20 20 0 10 -10 10 0 10 -20 20 0 10 -30 30 0 10 -10 10 0 40 -10 10 0 40 -10 10 0 100 -10 10 0 20 -10 10 0 20 -10 10 0 10 -20 20 0 20 -10 10 0 10 -10 10 0 10 -10 10 0 10 -20 20 0 10 -20 20 0 10 -10 10 0 10 -10 10 0 90 10 10 0 90 -10 10 0 10 -10 10 0 10 -10 10 0 20 -10 10 0 50 -10 10 0 20 -10 10 0 20 -10 10 0 40 10 10 0 30 10 10 0 200 -10 10 0 40 -10 10 0 80 -10 10 0 20 -10 10 0 10 -10 10 0 10 -10 10 0 40 -10 10 0 30 -10 10 0 20 -10 10 0 20 -10 10 0 40 -10 10 0 30 -10 10 0 20 -10 10 0 20 -24 24 -10 0 -10 10 -10 0 -46 46 0 10 -24 24 -10 0 -6 6 0 10 -10 10 0 10 -10 10 0 30 -34 34 -10 0 -16 16 0 10 -10 10 0 10 -14 14 -10 0 -10 10 -30 0 -16 16 0 10 -10 10 0 30 -10 10 0 70 -10 10 0 30 -10 10 0 10 -10 10 0 10 -44 44 -10 0 -10 10 -30 0 -10 10 -30 0 -10 10 -10 0 -46 46 0 10 -20 20 0 10 -4 4 -10 0 -50 50 -10 0 -10 10 -10 0 -10 10 -30 0 -10 10 -20 0 -10 10 -20 0 -10 10 -10 0 -10 10 -10 0 -6 6 0 10 -24 24 -10 0 -10 10 -10 0 -10 10 -20 0 -10 10 -20 0 -10 10 -20 0 -26 26 0 10 -4 4 -10 0 -66 66 0 10 -4 4 -10 0 -10 10 -10 0 -10 10 -20 0 -10 10 -40 0 -20 20 -10 0 -10 10 -10 0 -10 10 -10 0 -30 30 -10 0 -10 10 -60 0 -10 10 -40 0 -20 20 -10 0 -10 10 -10 0 -10 10 -10 0 -10 10 -20 0 -10 10 -30 0 -10 -10 -130 0 -10 10 -60 0 -10 10 -130 0 -10 -10 -80 0 -10 10 -80 0 -10 10",
+      "inner contours": [],
+      "class name": "CNAT",
+      "instance name": "region0",
+      "blob name": "c-0-1984.3x-1229.9y",
+      "id": 0,
+      "note": "",
+      "data": {
+       "areaConvex": 418.2,
+       "areaBBox": 552.1,
+       "majSideRectangle": 23.5,
+       "minSideRectangle": 23.0,
+       "orientationRectangle": -9.01,
+       "majAxisEllipse": 24.4,
+       "minAxisEllipse": 21.6,
+       "orientationEllipse": -46.49,
+       "eccentricityEllipse": 0.47
+      }
+     }
+    ],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150166.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150166",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150167.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150167",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150168.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150168",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": 0.078,
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [
+     {
+      "bbox": [
+       782,
+       1191,
+       1934,
+       1350
+      ],
+      "centroid": [
+       2184.5,
+       1543.4
+      ],
+      "area": 1151291.0,
+      "perimeter": 8474.2,
+      "contour": "29630 21294 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 10 0 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 6 6 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 -6 -6 -4 -4 0 -10 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -10 0 -4 -4 -6 -6 -10 0 -10 0 -4 -4 -6 -6 -10 0 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -6 -6 -4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 0 -10 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 0 -10 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 0 10 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 6 -6 4 -4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 10 0 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 10 0 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 0 10 6 6 4 4 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 6 6 4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 0 10 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 6 -4 4",
+      "inner contours": [
+       "17154 15500 6 -6 10 0 10 0 10 0 10 0 4 -4 6 -6 10 0 10 0 10 0 4 -4 6 -6 10 0 10 0 10 0 4 -4 6 -6 10 0 10 0 4 -4 6 -6 10 0 10 0 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 -6 -4 -4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -6 -6 -4 -4 -10 0 -10 0 -10 0 -10 0 -6 -6 -4 -4 -10 0 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -10 0 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 -6 6 -4 4 0 10 -6 6 -4 4 0 10 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 0 10 -6 6 -4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 0 10 4 4 6 6 0 10 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 0 10 4 4 6 6 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 0 10 4 4 6 6 0 10 4 4 6 6 0 10 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 0 10 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 10 0 6 6 4 4 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 10 0 6 6 4 4 10 0 10 0 10 0 6 6 4 4 10 0 4 -4",
+       "28134 14310 6 -6 10 0 4 -4 6 -6 10 0 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 6 -6 4 -4 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 -4 -4 -6 -6 0 -10 0 -10 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 0 -10 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -6 -6 -4 -4 -10 0 -6 -6 -4 -4 -6 -6 -4 -4 -10 0 -10 0 -6 -6 -4 -4 -10 0 -10 0 -10 0 -6 -6 -4 -4 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 -6 6 -10 0 -4 4 -6 6 -4 4 0 10 0 10 -6 6 -4 4 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 4 4 6 6 0 10 4 4 6 6 0 10 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 6 6 4 4 10 0 6 6 4 4 10 0 6 6 4 4 10 0 6 6 4 4 10 0 10 0 10 0 10 0 6 6 4 4 10 0 10 0 10 0 10 0 10 0 6 6 4 4 10 0 10 0 10 0 10 0 10 0 10 0 10 0 10 0 4 -4"
+      ],
+      "class name": "ORBI",
+      "instance name": "region0",
+      "blob name": "c-0-2184.6x-1543.4y",
+      "id": 0,
+      "note": "",
+      "data": {
+       "areaConvex": 11665.5,
+       "areaBBox": 15745.2,
+       "majSideRectangle": 150.4,
+       "minSideRectangle": 104.3,
+       "orientationRectangle": -0.5,
+       "majAxisEllipse": 178.7,
+       "minAxisEllipse": 89.6,
+       "orientationEllipse": -1.08,
+       "eccentricityEllipse": 0.86
+      }
+     }
+    ],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150169.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150169",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  },
+  {
+   "rect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "map_px_to_mm_factor": "1",
+   "width": 4000,
+   "height": 3000,
+   "annotations": {
+    "regions": [],
+    "points": []
+   },
+   "layers": [],
+   "channels": [
+    {
+     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/water/red_wc_9-15-26/P9150170.JPG",
+     "type": "RGB"
+    }
+   ],
+   "id": "P4AD0883",
+   "name": "P9150170",
+   "workspace": [],
+   "export_dataset_area": [],
+   "acquisition_date": "2026-11-07",
+   "georef_filename": "",
+   "metadata": {},
+   "sampling_areas": [],
+   "grid": null
+  }
+ ],
+ "correspondences": {},
+ "genet": {},
+ "region_attributes": {
+  "name": "",
+  "description": "",
+  "data": [
+   {
+    "name": "areaConvex",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "areaBBox",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "majSideRectangle",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "minSideRectangle",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "orientationRectangle",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "majAxisEllipse",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "minAxisEllipse",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "orientationEllipse",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   },
+   {
+    "name": "eccentricityEllipse",
+    "type": "decimal number",
+    "min": null,
+    "max": null,
+    "keywords": []
+   }
+  ]
+ },
+ "spatial_reference_system": null,
+ "metadata": {},
+ "image_metadata_template": {},
+ "markers": {}
 }

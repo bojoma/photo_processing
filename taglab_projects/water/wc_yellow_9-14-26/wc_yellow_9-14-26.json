@@ -4685,28 +4685,6 @@
     "regions": [
      {
       "bbox": [
-       953,
-       2763,
-       18,
-       12
-      ],
-      "centroid": [
-       2772.8,
-       960.1
-      ],
-      "area": 33.0,
-      "perimeter": 25.5,
-      "contour": "27750 9624 -30 0 -10 -10 -20 0 -14 -14 14 -14 30 0 10 -10 10 0 10 10 10 0 10 10 10 0 4 4 -4 4 -10 0 -20 20",
-      "inner contours": [],
-      "class name": "Empty",
-      "instance name": "region0",
-      "blob name": "c-0-2772.8x-960.1y",
-      "id": 1,
-      "note": "",
-      "data": {}
-     },
-     {
-      "bbox": [
        516,
        1412,
        1332,
@@ -21946,7 +21924,7 @@
       "Id": 1,
       "X": 1345,
       "Y": 1906,
-      "Class": "Empty",
+      "Class": "SSID",
       "Note": "",
       "Data": {}
      },

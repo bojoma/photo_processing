@@ -1393,7 +1393,7 @@
       "Id": 0,
       "X": 2248,
       "Y": 1267,
-      "Class": "Empty",
+      "Class": "SSID",
       "Note": "M",
       "Data": {}
      }

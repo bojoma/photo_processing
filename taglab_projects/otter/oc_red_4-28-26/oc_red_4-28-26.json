@@ -932,14 +932,22 @@
    ],
    "visible": true
   },
-   "MADR": {
-     "id": "MADR",
-     "name": "MADR",
-     "description": "Madracis spp.",
-     "fill": [64, 128, 255],
-     "border": [200, 200, 200],
-     "visible": true
-   }
+  "MADR": {
+   "id": "MADR",
+   "name": "MADR",
+   "description": null,
+   "fill": [
+    64,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  }
  },
  "images": [
   {
@@ -33907,7 +33915,7 @@
       "X": 2312,
       "Y": 1698,
       "Class": "Empty",
-      "Note": "",
+      "Note": "heron and moe",
       "Data": {}
      }
     ]

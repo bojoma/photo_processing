@@ -932,14 +932,22 @@
    ],
    "visible": true
   },
-   "MADR": {
-     "id": "MADR",
-     "name": "MADR",
-     "description": "Madracis spp.",
-     "fill": [64, 128, 255],
-     "border": [200, 200, 200],
-     "visible": true
-   }
+  "MADR": {
+   "id": "MADR",
+   "name": "MADR",
+   "description": null,
+   "fill": [
+    64,
+    128,
+    255
+   ],
+   "border": [
+    200,
+    200,
+    200
+   ],
+   "visible": true
+  }
  },
  "images": [
   {
@@ -3972,50 +3980,6 @@
        "orientationEllipse": 11.18,
        "eccentricityEllipse": 0.58
       }
-     },
-     {
-      "bbox": [
-       1099,
-       1318,
-       9,
-       23
-      ],
-      "centroid": [
-       1323.4,
-       1111.9
-      ],
-      "area": 28.0,
-      "perimeter": 33.0,
-      "contour": "13230 11194 -4 -4 0 -90 0 -60 4 -4 4 4 0 20 10 10 0 110 -14 14",
-      "inner contours": [],
-      "class name": "Empty",
-      "instance name": "region0",
-      "blob name": "c-0-1323.4x-1111.9y",
-      "id": 1,
-      "note": "",
-      "data": {}
-     },
-     {
-      "bbox": [
-       1141,
-       1497,
-       19,
-       13
-      ],
-      "centroid": [
-       1506.7,
-       1147.9
-      ],
-      "area": 52.0,
-      "perimeter": 31.3,
-      "contour": "15050 11514 -20 0 -4 -4 0 -20 -10 -10 0 -20 4 -4 110 0 4 4 -10 10 0 10 -14 14 -20 0 -10 10 -20 0 -10 10",
-      "inner contours": [],
-      "class name": "Empty",
-      "instance name": "region0",
-      "blob name": "c-0-1506.8x-1147.9y",
-      "id": 2,
-      "note": "",
-      "data": {}
      }
     ],
     "points": []

@@ -7797,28 +7797,6 @@
        "orientationEllipse": 30.0,
        "eccentricityEllipse": 0.62
       }
-     },
-     {
-      "bbox": [
-       1100,
-       2009,
-       12,
-       16
-      ],
-      "centroid": [
-       2016.0,
-       1109.1
-      ],
-      "area": 35.0,
-      "perimeter": 23.3,
-      "contour": "20160 11134 -10 0 -4 -4 0 -10 -10 -10 0 -30 10 -10 0 -20 4 -4 10 0 24 24 0 50 -4 4 -10 0 -10 10",
-      "inner contours": [],
-      "class name": "Empty",
-      "instance name": "region0",
-      "blob name": "c-0-2016.1x-1109.1y",
-      "id": 1,
-      "note": "",
-      "data": {}
      }
     ],
     "points": []

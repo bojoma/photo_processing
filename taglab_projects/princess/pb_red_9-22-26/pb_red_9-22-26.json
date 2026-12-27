@@ -4165,7 +4165,7 @@
       "Id": 0,
       "X": 3183,
       "Y": 1313,
-      "Class": "Empty",
+      "Class": "SSID",
       "Note": "U",
       "Data": {}
      }
@@ -6065,7 +6065,7 @@
       "Id": 2,
       "X": 2351,
       "Y": 1292,
-      "Class": "Empty",
+      "Class": "SIDE",
       "Note": "",
       "Data": {}
      },

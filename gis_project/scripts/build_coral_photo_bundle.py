@@ -17,6 +17,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE_ROOT = PROJECT_ROOT.parent
 DEFAULT_TAGLAB_ROOT = WORKSPACE_ROOT / "taglab_projects"
 DEFAULT_COORDINATES_ROOT = WORKSPACE_ROOT / "data" / "cleaned_coordinates"
+DEFAULT_MASTER_CSV = WORKSPACE_ROOT / "data" / "master_taglab_data.csv"
 DEFAULT_PHOTO_ROOT = WORKSPACE_ROOT.parent / "camera_offloads"
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "coral_photo_bundle"
 DEFAULT_GPS_OVERRIDES = PROJECT_ROOT / "gps_coordinate_overrides.csv"
@@ -302,6 +303,74 @@ def selected_annotations(image):
     return selected
 
 
+def load_master_annotations(path):
+    annotations_by_photo = defaultdict(list)
+    with path.open("r", newline="", encoding="utf-8-sig") as file:
+        reader = csv.DictReader(file)
+        columns = {
+            name.strip().casefold(): name
+            for name in (reader.fieldnames or [])
+            if name is not None
+        }
+        has_project_folder = "project_folder" in columns
+        has_split_project = {"bay", "taglab_project"}.issubset(columns)
+        required_fields = {"photo_filename", "class"}
+        missing_fields = required_fields - columns.keys()
+        if not has_project_folder and not has_split_project:
+            missing_fields.add("project_folder (or bay and taglab_project)")
+        if missing_fields:
+            raise ValueError(
+                f"{path} is missing required columns: "
+                + ", ".join(sorted(missing_fields))
+            )
+
+        for line_number, row in enumerate(reader, start=2):
+            def value(field):
+                column = columns.get(field)
+                return (row.get(column) or "").strip() if column else ""
+
+            project_folder = value("project_folder")
+            if not project_folder and has_split_project:
+                project_folder = f"{value('bay')}/{value('taglab_project')}"
+            filename = value("photo_filename")
+            class_name = value("class").upper()
+            if not project_folder or not filename or not class_name:
+                continue
+            if class_name not in TARGET_CLASSES:
+                continue
+
+            project_path = _safe_project_path(project_folder)
+
+            def measurement(field):
+                raw_value = value(field)
+                if not raw_value:
+                    return 0.0
+                try:
+                    return round(float(raw_value), 3)
+                except ValueError as exc:
+                    raise ValueError(
+                        f"Invalid {field} in {path} at row {line_number}"
+                    ) from exc
+
+            annotations_by_photo[
+                (project_path.as_posix().casefold(), Path(filename).stem.casefold())
+            ].append(
+                {
+                    "class": class_name,
+                    "taxon_group": CLASS_GROUPS[class_name],
+                    "annotation_type": value("annotation_type"),
+                    "colony_id": value("colony_id"),
+                    "substrate": value("substrate"),
+                    "notes": value("notes"),
+                    "area_cm2": measurement("area_cm2"),
+                    "perimeter_cm": measurement("perimeter_cm"),
+                    "length_cm": measurement("length_cm"),
+                    "width_cm": measurement("width_cm"),
+                }
+            )
+    return annotations_by_photo
+
+
 def source_image_for(image, photo_root):
     channels = image.get("channels") or []
     rgb_channels = [
@@ -360,6 +429,7 @@ def collect_photos(
     photo_root,
     photo_base_url,
     gps_overrides_path=None,
+    master_csv_path=DEFAULT_MASTER_CSV,
 ):
     if not taglab_root.is_dir():
         raise FileNotFoundError(f"TagLab project root not found: {taglab_root}")
@@ -370,6 +440,7 @@ def collect_photos(
     if not project_jsons:
         raise FileNotFoundError(f"No TagLab project JSON files found in {taglab_root}")
 
+    annotations_by_photo = load_master_annotations(master_csv_path)
     unique_coordinates = load_unique_photo_coordinates(coordinates_root)
     gps_overrides = load_gps_overrides(gps_overrides_path)
     records = []
@@ -385,12 +456,16 @@ def collect_photos(
         for image in project.get("images", []):
             if not isinstance(image, dict):
                 continue
-            annotations = selected_annotations(image)
+            image_name = image.get("name") or ""
+            annotations = annotations_by_photo.get(
+                (project_path.as_posix().casefold(), Path(image_name).stem.casefold()),
+                [],
+            )
             if not annotations:
                 continue
             source = source_image_for(image, photo_root)
             filename = source.name
-            photo_stem = Path(str(image.get("name") or filename)).stem.casefold()
+            photo_stem = Path(str(image_name or filename)).stem.casefold()
             override_key = (project_path.as_posix().casefold(), photo_stem)
             coordinate = gps_overrides.get(override_key)
             coordinate_match = "track_timestamp" if coordinate else "project"
@@ -613,6 +688,7 @@ def parse_args():
     parser.add_argument(
         "--coordinates-root", type=Path, default=DEFAULT_COORDINATES_ROOT
     )
+    parser.add_argument("--master-csv", type=Path, default=DEFAULT_MASTER_CSV)
     parser.add_argument("--photo-root", type=Path, default=DEFAULT_PHOTO_ROOT)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument(
@@ -644,6 +720,7 @@ def main():
         args.photo_root.expanduser().resolve() if args.photo_root else None,
         args.photo_base_url,
         args.gps_overrides.expanduser().resolve() if args.gps_overrides else None,
+        args.master_csv.expanduser().resolve(),
     )
     report = build_bundle(args.output_dir, records, replace_existing=args.replace)
     print(
