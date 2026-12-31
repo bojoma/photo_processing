@@ -18,6 +18,7 @@ parent folder to `--project` exports all projects below it.
 import argparse
 import json
 import csv
+import re
 from pathlib import Path
 import sys
 
@@ -29,6 +30,10 @@ MASTER_CSV = REPO_ROOT / 'data' / 'master_taglab_data.csv'
 
 def normalize_photo_filename(filename):
     return Path(str(filename).strip()).stem.casefold()
+
+
+def normalize_project_name(project_name):
+    return re.sub(r'[^a-z0-9]', '', str(project_name).strip().casefold())
 
 
 def load_gps_coordinates():
@@ -46,7 +51,7 @@ def load_gps_coordinates():
         project_key = path.stem.casefold()
         if not project_key.endswith(suffix):
             continue
-        project_key = project_key[:-len(suffix)]
+        project_key = normalize_project_name(project_key[:-len(suffix)])
 
         with path.open('r', newline='', encoding='utf-8-sig') as f:
             reader = csv.DictReader(f)
@@ -93,7 +98,7 @@ def load_gps_coordinates():
 
 
 def add_gps_coordinates(rows, gps_coordinates, project_key):
-    project_coordinates = gps_coordinates.get(project_key.casefold(), {})
+    project_coordinates = gps_coordinates.get(normalize_project_name(project_key), {})
     for row in rows:
         lat, lon = project_coordinates.get(
             normalize_photo_filename(row['photo_filename']),

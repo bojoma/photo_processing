@@ -20182,37 +20182,6 @@
    "layers": [],
    "channels": [
     {
-     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/nathaniel/yellow_nb_2-6-26/P2AD0769-MB\u2019s MacBook Pro.JPG",
-     "type": "RGB"
-    }
-   ],
-   "id": "P2AD0769-MB\u2019s MacBook Pro",
-   "name": "P2AD0769-MB\u2019s MacBook Pro",
-   "workspace": [],
-   "export_dataset_area": [],
-   "acquisition_date": "2026-02-06",
-   "georef_filename": "",
-   "metadata": {},
-   "sampling_areas": [],
-   "grid": null
-  },
-  {
-   "rect": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "map_px_to_mm_factor": "1",
-   "width": 4000,
-   "height": 3000,
-   "annotations": {
-    "regions": [],
-    "points": []
-   },
-   "layers": [],
-   "channels": [
-    {
      "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/nathaniel/yellow_nb_2-6-26/P2AD0769.JPG",
      "type": "RGB"
     }
@@ -21289,37 +21258,6 @@
       "Data": {}
      }
     ]
-   },
-   "layers": [],
-   "channels": [
-    {
-     "filename": "/Users/margofarley/Desktop/thesis/hurricane_hole/surveys/camera_offloads/nathaniel/yellow_nb_2-6-26/P2AD0796-MB\u2019s MacBook Pro.JPG",
-     "type": "RGB"
-    }
-   ],
-   "id": "P2AD0796-MB\u2019s MacBook Pro",
-   "name": "P2AD0796-MB\u2019s MacBook Pro",
-   "workspace": [],
-   "export_dataset_area": [],
-   "acquisition_date": "2026-02-06",
-   "georef_filename": "",
-   "metadata": {},
-   "sampling_areas": [],
-   "grid": null
-  },
-  {
-   "rect": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "map_px_to_mm_factor": "1",
-   "width": 4000,
-   "height": 3000,
-   "annotations": {
-    "regions": [],
-    "points": []
    },
    "layers": [],
    "channels": [
