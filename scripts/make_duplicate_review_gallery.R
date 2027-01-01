@@ -5,7 +5,7 @@
 # to find duplicated coral images
 master_taglab_data <- read_csv("data/master_taglab_data.csv")
 
-max_distance_m <- 3
+max_distance_m <- 5
 min_area_ratio <- 0.9
 
 observations <- master_taglab_data %>%

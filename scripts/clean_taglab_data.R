@@ -4,9 +4,9 @@ library(readxl)
 library(openxlsx)
 
 
-raw <- read_csv("data/master_taglab_data.csv")
+raw <- read_excel("data/master_taglab_data_copy.xlsx")
 
-# join re-exported taglab project coords to the master excel
+# to join re-exported taglab project coords to the master excel
 coordinate_exports <- bind_rows(
   read_csv("taglab_projects/nathaniel/nb_red_3-31-26/nb_red_3-31-26_export.csv", show_col_types = FALSE),
   read_csv("taglab_projects/nathaniel/nb_red_2-4-26/nb_red_2-4-26_export.csv", show_col_types = FALSE),
@@ -19,7 +19,7 @@ coordinate_exports <- bind_rows(
   select(project_folder, photo_filename, lat_csv = lat, lon_csv = lon) %>%
   distinct(project_folder, photo_filename, .keep_all = TRUE)
 
-master_taglab_data <- read_excel("data/master_taglab_data.xlsx") %>%
+master_taglab_data <- read_excel("data/master_taglab_data_copy.xlsx") %>%
   left_join(
     coordinate_exports,
     by = c("project_folder", "photo_filename")
@@ -53,7 +53,7 @@ writeData(
 
 saveWorkbook(wb, output_path, overwrite = TRUE)
 
-master_taglab_data <- master_taglab_data %>%
+taglab_data <- raw %>%
   mutate(
     bay = sub("/.*$", "", project_folder),
     taglab_project = sub("^.*/", "", project_folder)) %>% 
@@ -69,7 +69,7 @@ missing_coords %>%
 write_csv(master_taglab_data,"data/master_taglab_data.csv")
 
 # to find duplicated coral images
-max_distance_m <- 3
+max_distance_m <- 5
 min_area_ratio <- 0.9
 
 observations <- master_taglab_data %>%
@@ -124,7 +124,7 @@ potential_duplicates <- observations %>%
 # Sum measured area across photos explicitly linked as the same genet in Notes.
 # The class exclusions come from taglab_projects/coral_dictionary.json.
 excluded_genet_classes <- c(
-  "SRAD", "SSID", "SIDE", "SIST", "RSID",
+  "SRAD", "SSID", "SIDE", "SIST", "RSID", "FFRA",
   "PDIG", "PAST", "PDIV", "PFUR", "PORI", "PPOR", "RPOR"
 )
 
